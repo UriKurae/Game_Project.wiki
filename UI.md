@@ -25,4 +25,7 @@ If the player decides to wait and not do anything, a tutorial gameplay will play
 
 ![](https://i.imgur.com/1cj3u5V.png)
 
+After that tutorial demonstration, another gameplay will appear, but this one will give us the information of each weapon
+
+![](https://i.imgur.com/EZTOXUc.png)
 
