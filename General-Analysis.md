@@ -6,7 +6,9 @@
 - History
 - Versions of the game
 
-## Genre and similar games
+## Genre
+
+## Similar Games
 
 ## Technical profile
 
