@@ -29,10 +29,10 @@ After that tutorial demonstration, another gameplay will appear, but this one wi
 
 ![](https://i.imgur.com/aE79Xal.png)
 
-1. This gives us the number of the item, with a bubble blue type of letter, the choice of the color is good since it follows the theme of the screen. 
-2. The name of the item in that moment will appear in this space.
-3. In this space, we will be given the image of the item, in this case, the double wire.
-4. This is a brief explanation of how the item works, as we can see, the item name has colored letter, that gives the item some weight in the description, since the explanation is for the item itself.
+1. **Item's number**: This gives us the number of the item, with a bubble blue type of letter, the choice of the color is good since it follows the theme of the screen. 
+2. **Item's name**: The name of the item in that moment will appear in this space.
+3. **Item's image**: In this space, we will be given the image of the item, in this case, the double wire.
+4. **Item's description**: This is a brief explanation of how the item works, as we can see, the item name has colored letter, that gives the item some weight in the description, since the explanation is for the item itself.
 
 
 
