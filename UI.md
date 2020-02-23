@@ -1,6 +1,6 @@
 # Page content
 
-* Game UI
+* [Game UI](https://github.com/UriKurae/Game_Project/wiki/UI#game-ui)
 
   * [Start menu](https://github.com/UriKurae/Game_Project/wiki/UI#start-menu)
 
