@@ -1,1 +1,1 @@
-Go [UP](https://github.com/UriKurae/Game_Project/wiki/General-Analysis), go to the next [PARAGRAPH](https://github.com/UriKurae/Game_Project/wiki/Design) or return [HOME](https://github.com/UriKurae/Game_Project/wiki).
+Go [UP](https://github.com/UriKurae/Game_Project/wiki) or go to the next [PARAGRAPH].
