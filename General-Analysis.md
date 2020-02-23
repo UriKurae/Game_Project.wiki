@@ -2,7 +2,9 @@
 
 - [Genre](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#genre)
 
-  - [Similar Games](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#similar-games)
+- [Similar Games](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#similar-games)
+
+- 
 
 - [Technical Profile](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#technical-profile)
 
@@ -12,7 +14,9 @@
 
 ## Genre
 
-### Similar Games
+## Similar Games
+
+## Market positioning
 
 ## Technical profile
 
