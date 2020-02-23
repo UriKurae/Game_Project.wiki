@@ -1,9 +1,13 @@
 # Page content
 
 * Game UI
+
   * Start menu
+
   * Demonstration screens
+
   * In-game screens
+
 * HUD Analysis
 
 # Game UI
