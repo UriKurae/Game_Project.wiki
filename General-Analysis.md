@@ -20,8 +20,6 @@
 
 Pang was originally created by Mitchell Corporation in 1989.
 
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwarosu.org%2Fvr%2Fthread%2F4372074&psig=AOvVaw2SI4ZB5lYJP6mYw23nBlgH&ust=1582561665947000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLDA9OCL6OcCFQAAAAAdAAAAABAK
-
 ### Versions of the game
 
 The arcade version was released by Mitchell Corporation in Japan and Europe. In Japan it was called _Pomping World_ and in Europe it was called Pang. In North America, it was released by Capcom with the name _Buster Bros_. 
