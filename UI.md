@@ -3,8 +3,7 @@
 * Game UI
   * Start menu
   * Demonstration videos
-
-
+  * In-game screens
 
 # Game UI
 
@@ -42,4 +41,7 @@ After each gameplay video, we will be shown a list of best rankings from other p
 ![](https://i.imgur.com/EFZeoeh.png)
 _________________________________________________________________________________________________________________________
 
+## In-game screens
 
+When we start playing we will be presented with a map that resembles the world's map. The UI is pretty basic: A description text at the bottom explaining what to do, the name of the level and its stages in yellow, a number that is a timer to how much time we have left to make a choice and the points represent each locations of the map.
+![](https://i.imgur.com/jjoJZhj.png)  
