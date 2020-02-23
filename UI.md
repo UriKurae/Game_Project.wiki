@@ -47,6 +47,7 @@ When we start playing we will be presented with a map that resembles the world's
 
 ![](https://i.imgur.com/jjoJZhj.png)  
 _________________________________________________________________________________________________________________________
+## Heads Up Display (HUD)
 
 When we are finally playing a level, we will have a screen like this:
 
