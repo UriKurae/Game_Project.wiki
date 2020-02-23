@@ -2,8 +2,9 @@
 
 * Game UI
   * Start menu
-  * Demonstration videos
+  * Demonstration screens
   * In-game screens
+* HUD Analysis
 
 # Game UI
 
@@ -19,7 +20,7 @@ Then the player will be presented with a small animation of the game's main logo
 
 ![](https://i.imgur.com/10ooh6I.png)
 
-## Demonstration videos
+## Demonstration screens
 
 If the player decides to wait and not do anything, a tutorial gameplay will play which has in screen a sprite of some kids and text explaining you how to play and giving you some tips. The text is easy to read since the background is black and the text is white. Also, by having some kids as a sprite, it gives the player some immersion to the game, feeling that someone is talking to him.
 
@@ -47,7 +48,7 @@ When we start playing we will be presented with a map that resembles the world's
 
 ![](https://i.imgur.com/jjoJZhj.png)  
 _________________________________________________________________________________________________________________________
-## Heads Up Display (HUD)
+# Heads Up Display (HUD) analysis
 
 When we are finally playing a level, we will have a screen like this:
 
