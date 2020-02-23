@@ -20,6 +20,6 @@ Then the player will be presented with a small animation of the game's main logo
 
 If the player then inserts a coin, the game will start and we will play a tutorial where we can see a sprite of a kid and some text telling us the game rules.
 
-![](https://imgur.com/a/662q28P)
+![](https://imgur.com/1cj3u5V)
 
 
