@@ -4,6 +4,8 @@
 
 - [Similar Games](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#similar-games)
 
+  - [Space Invaders](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#space-invaders)
+
 - [Market Positioning](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#market-positioning)
 
 - [Technical Profile](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#technical-profile)
