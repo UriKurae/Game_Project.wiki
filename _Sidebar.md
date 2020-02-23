@@ -10,4 +10,4 @@
 
 [6. Art](https://github.com/UriKurae/Game_Project/wiki/Art)
 
-7. External links
+[7. External links](https://github.com/UriKurae/Game_Project/wiki/External-links)
