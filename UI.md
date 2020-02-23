@@ -62,6 +62,12 @@ If we beat the game, a pixel animation will appear, and after all the credits th
 ![](https://i.imgur.com/nAJKDxb.png)
 
 _________________________________________________________________________________________________________________________
+However, if we die and we don't have more lifes left, we will be asked if we want to continue, if we chose not to, the game will ask us to input our name, and we will be given our current score. A "Game Over" text will appear in the middle of the screen and after some moments we will be redirected to the main title with the little animation.
+
+![](https://i.imgur.com/nAJKDxb.png)
+_________________________________________________________________________________________________________________________
+
+
 # Heads Up Display (HUD) analysis
 
 When we are finally playing a level, we will have a screen like this:
