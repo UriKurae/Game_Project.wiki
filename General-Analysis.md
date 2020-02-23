@@ -18,7 +18,7 @@
 
 ## Genre
 
-Pang is a cooperative two-player arcade action videogame. There was a similar much earlier videogame called Cannon Ball made by [Hudson Soft](https://en.wikipedia.org/wiki/Hudson_Soft). This possibly inspired Mitchell Corporation to create Pang.
+Pang is a cooperative two-player arcade action videogame. The action video games emphasizes physical challenges, hand eye-coordination and reaction time. Usually, in this type of video games, the player controls a character or an avatar, and has to avoid obstacles and battling enemies, with different skills, as well as weapons or other tools at their disposal.
 
 ![Pang](https://github.com/LucasPG14/My-first-project/blob/master/pang_arcade.jpg)
 
@@ -32,7 +32,7 @@ Pang is a cooperative two-player arcade action videogame. There was a similar mu
 
 ### Cannon Ball
 
-Cannon Ball is an arcade video game created by Hudson Soft in 1983.
+Cannon Ball is an arcade video game created by [Hudson Soft](https://en.wikipedia.org/wiki/Hudson_Soft) in 1983.
 
 ![CannonBall](https://github.com/LucasPG14/My-first-project/blob/master/Cannon%20Ball%202.png)
 
