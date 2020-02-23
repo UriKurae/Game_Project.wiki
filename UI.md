@@ -57,8 +57,8 @@ After we complete a stage, a image of the protagonist will appear, with also sta
 ![](https://i.imgur.com/6YaKRP3.png)
 
 _________________________________________________________________________________________________________________________
-If we beat the game, a pixel animation will appear, and after all the credits there will be a text in the middle of the screen which says "Game Over". At the bottom we will be shown our score and we will have the chance to input our name.
-
+If we beat the game, a pixel animation will appear, and after some explanation of our adventure and all the credits there will be a text in the middle of the screen which says "Game Over". At the bottom we will be shown our score and we will have the chance to input our name.
+![](https://i.imgur.com/G0KP5jk.png)
 ![](https://i.imgur.com/nAJKDxb.png)
 
 _________________________________________________________________________________________________________________________
