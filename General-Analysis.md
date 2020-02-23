@@ -20,7 +20,7 @@
 
 Pang is a cooperative two-player arcade action videogame. The action video games emphasizes physical challenges, hand eye-coordination and reaction time. Usually, in this type of video games, the player controls a character or an avatar, and has to avoid obstacles and battling enemies, with different skills, as well as weapons or other tools at their disposal.
 
-In Pang, there are differents stages and the player has to complete them to arrive to the final stage. The objective of Pang is to destroy the balls with a weapon, that initially it is a harpoon.
+In Pang, there are differents stages and the player has to complete them to arrive to the final stage. The objective of Pang is to destroy the balls with a weapon, that initially it is an harpoon.
 
 ![Pang](https://github.com/LucasPG14/My-first-project/blob/master/pang_arcade.jpg)
 
