@@ -1,4 +1,16 @@
 # Design
 ## Narrative Structure
-
 The Buster Brothers must go on a trip to fight against bouncing balloons that are terrorizing the world.
+
+## Level Analysis
+The game has 50 levels at 17 different real locations as Mount Fuji, Taj Mahal, Paris, Barcelona, New York and London, among others.
+The difficulty gets incremented by passing the levels and things such as platforms on the "sky" appear (few can be broken by shooting them), also animals that can kill you. There are no bosses and the bigger balls bounce more than the little ones.
+The power-ups can be taken when you shoot a balloon and it, randomly, drops a shield or a gun such as: 
+	- Double Wire, a twin harpoon that allows two shots at once.
+	- Power Wire, a grappling hook that stays attached to the ceiling or block for a short 	period of time. This time can be decreased by rapidly pressing the fire button.
+	- Vulcan Missile, a high-caliber gun that works much like a machine gun allowing 	rapid shots.
+There is unlimited ammunition. Other bonuses are: 
+	- A force field.
+	- An hourglass that slows the balls down.
+	- A clock which stops the balls for a short time.
+	- Dynamite that pops all of the balloons down to their smallest size simultaneously. 
