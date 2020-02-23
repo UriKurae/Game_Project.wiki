@@ -18,3 +18,6 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 * A clock which stops the balls for a short time.
 * Dynamite that pops all of the balloons down to their smallest size simultaneously. 
 
+## Gameplay
+The player/s must try to shoot every ball until there is none left with his arpoon. Sometimes the player will need to climb or go down stairs to not die. Also he must be aware of the creatures: birds, robots and crabs, not all of them will help.
+
