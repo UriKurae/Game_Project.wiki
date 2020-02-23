@@ -1,3 +1,11 @@
+# Page Content
+
+- Genre
+- Similar games
+- Technical profile
+- History
+- Versions of the game
+
 ## Genre and similar games
 
 ## Technical profile
