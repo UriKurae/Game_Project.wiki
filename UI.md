@@ -67,3 +67,5 @@ To better understanding of the UI, we decided to frame each element of the scree
 1. **Score**: Indicator of how much score we got from an item.
 2. **Item**: In this space we will have the item we have currently equiped.
 _________________________________________________________________________________________________________________________
+
+
