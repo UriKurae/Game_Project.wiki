@@ -33,7 +33,11 @@ After that tutorial demonstration, another gameplay will appear, but this one wi
 2. **Item's name**: The name of the item in that moment will appear in this space.
 3. **Item's image**: In this space, we will be given the image of the item, in this case, the double wire.
 4. **Item's description**: This is a brief explanation of how the item works, as we can see, the item name has colored letter, that gives the item some weight in the description, since the explanation is for the item itself.
+_________________________________________________________________________________________________________________________
 
+After each gameplay video, we will be shown a list of best rankings from other players. This includes a top 10 players and it shows: The position of the ranking (1st, 2nd, 3rd...), the score, the name of the player, and how many stages did he/she managed to do.
+
+![](https://i.imgur.com/EFZeoeh.png)
 
 
 
