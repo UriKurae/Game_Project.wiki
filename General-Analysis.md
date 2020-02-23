@@ -20,7 +20,7 @@
 
 Pang was originally created by Mitchell Corporation in 1989.
 
-![Mitchell Corporation logo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwarosu.org%2Fvr%2Fthread%2F4372074&psig=AOvVaw2SI4ZB5lYJP6mYw23nBlgH&ust=1582561665947000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLDA9OCL6OcCFQAAAAAdAAAAABAK)
+![Mitchell Corporation logo](https://i.warosu.org/data/vr/img/0043/72/1509714522061.png)
 
 ### Versions of the game
 
