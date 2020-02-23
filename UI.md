@@ -18,8 +18,7 @@ Then the player will be presented with a small animation of the game's main logo
 
 ![](https://i.imgur.com/10ooh6I.png)
 
-If the player then inserts a coin, the game will start and we will play a tutorial where we can see a sprite of a kid and some text telling us the game rules.
-
+If the player decides to wait and not do anything, a tutorial gameplay will play which has in screen a sprite of some kids and text explaining you how to play and giving you some tips. The text is easy to read since the background is black and the text is white, which is a good decision. Also, by having some kids as a sprite, it gives the player some immersion to the game, feeling that someone is talking to him.
 ![](https://imgur.com/1cj3u5V)
 
 
