@@ -1,5 +1,3 @@
-General Analysis
-
 ## Genre and similar games
 
 ## Technical profile
