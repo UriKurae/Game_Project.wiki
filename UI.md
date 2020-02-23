@@ -48,4 +48,7 @@ When we start playing we will be presented with a map that resembles the world's
 ![](https://i.imgur.com/jjoJZhj.png)  
 _________________________________________________________________________________________________________________________
 
+When we are finally playing a level, we will have a screen like this:
+
+![](https://i.imgur.com/Bjob3Ke.png)
 
