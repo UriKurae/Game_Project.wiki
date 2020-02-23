@@ -17,18 +17,18 @@ The game consists of destroying all the balls in the screen with the help of an 
 
 Lucas Pérez
 * Gameplay Programmer
-* [Lucas Github](https://github.com/LucasPG14)
+* [Lucas's Github](https://github.com/LucasPG14)
 
 David González
 * Q&A
-* [David Github](https://github.com/MagiX7)
+* [David's Github](https://github.com/MagiX7)
 
 Carlos Megía
 * Programmer/Art
-* [Carlos Github](https://github.com/Chuchocoronel)
+* [Carlos's Github](https://github.com/Chuchocoronel)
 
 Oriol Bernal
 * Art
-* [Oriol Github ](https://github.com/UriKurae)
+* [Oriol's Github ](https://github.com/UriKurae)
 
 ## Section Index
