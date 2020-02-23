@@ -24,6 +24,8 @@ Pang is a cooperative two-player arcade action videogame. There was a similar mu
 
 [Space Invaders](https://en.wikipedia.org/wiki/Space_Invaders) is a arcade videogame created in 1979 by [Tomohiro Nishikado](https://en.wikipedia.org/wiki/Tomohiro_Nishikado). Space Invaders set the template for the Shoot 'em up genre. The objective of the videogame is to defeat wave after wave of aliens with a horizontally moving laser to earn the maximum points.
 
+![Space invaders](https://github.com/LucasPG14/My-first-project/blob/master/Space%20Invaders.jfif)
+
 ## Market positioning
 
 ## Technical profile
