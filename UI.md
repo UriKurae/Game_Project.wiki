@@ -14,7 +14,7 @@ The game starts with a brief text indicating copyright rights, the bad use of te
 ![](https://i.imgur.com/ZgB3V1O.png)
 
 
-Then the player will be presented with a small animation of the game's main logo and the company in charge of the game, Mitchell. In this screen, there is a blinking message that says: "Insert a coin" which will let us play. 
+Then the player will be presented with a small animation of the game's main logo and the company in charge of the game, Mitchell. In this screen, there is a blinking message that says: "Insert a coin" which will let us play. The logo is a word "Pang" which is the name of the game, it is presented with some black borders giving some depth to the title and by doing that, it feels less plannar and more "Alive". Also, we can see an explosion silhouette behind the letter "G" that represents the explosion of the balls when they explode.
 
 ![](https://i.imgur.com/10ooh6I.png)
 
