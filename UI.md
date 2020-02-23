@@ -8,7 +8,7 @@
 
   * [In-game screens](https://github.com/UriKurae/Game_Project/wiki/UI#in-game-screens)
 
-* HUD Analysis
+* [HUD Analysis](https://github.com/UriKurae/Game_Project/wiki/UI#heads-up-display-hud-analysis)
 
 # Game UI
 
