@@ -52,6 +52,11 @@ This is what we will be shown when we play a level, of course we have a lot of l
 
 ![](https://i.imgur.com/2TKVLiM.png)
 _________________________________________________________________________________________________________________________
+After we complete a stage, a image of the protagonist will appear, with also stage of the level, and the extra score:
+
+![](https://i.imgur.com/6YaKRP3.png)
+
+_________________________________________________________________________________________________________________________
 # Heads Up Display (HUD) analysis
 
 When we are finally playing a level, we will have a screen like this:
