@@ -5,7 +5,6 @@
 
 ![](https://i.imgur.com/yibELGG.png)
 
-
 ## Game Description
 
 Pang is an action arcade cooperative videogame released in 1989 by Mitchell Corporation. The company Ocean Software also produced home versions for this game in 1990 for the platforms: ZX Spectrum, Commodore 64, Amstrad CPC, Amiga, MS-DOS and Atari ST.
