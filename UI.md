@@ -13,6 +13,7 @@
 The game starts with a brief text indicating copyright rights, the bad use of terms and conditions will end up with copyright infringement and may cause severe penalties.
 
 ![](https://i.imgur.com/ZgB3V1O.png)
+_________________________________________________________________________________________________________________________
 
 
 Then the player will be presented with a small animation of the game's main logo and the company in charge of the game, Mitchell. In this screen, there is a blinking message that says: "Insert a coin" which will let us play. The logo is a word "Pang" which is the name of the game, it is presented with some black borders giving some depth to the title and by doing that, it feels less plannar and more "Alive". Also, we can see an explosion silhouette behind the letter "G" that represents the explosion of the balls when they explode.
@@ -24,6 +25,7 @@ Then the player will be presented with a small animation of the game's main logo
 If the player decides to wait and not do anything, a tutorial gameplay will play which has in screen a sprite of some kids and text explaining you how to play and giving you some tips. The text is easy to read since the background is black and the text is white. Also, by having some kids as a sprite, it gives the player some immersion to the game, feeling that someone is talking to him.
 
 ![](https://i.imgur.com/1cj3u5V.png)
+_________________________________________________________________________________________________________________________
 
 After that tutorial demonstration, another gameplay will appear, but this one will give us the information of each weapon:
 
@@ -38,6 +40,6 @@ ________________________________________________________________________________
 After each gameplay video, we will be shown a list of best rankings from other players. This includes a top 10 players and it shows: The position of the ranking (1st, 2nd, 3rd...), the score, the name of the player, and how many stages did he/she managed to do.
 
 ![](https://i.imgur.com/EFZeoeh.png)
-
+_________________________________________________________________________________________________________________________
 
 
