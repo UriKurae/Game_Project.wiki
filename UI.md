@@ -61,3 +61,9 @@ To better understanding of the UI, we decided to frame each element of the scree
 6. **Highest score**: Maximum score achieved on that level.
 7. **Ready**: This is an indicator to show the player that the level is going to start.
 8. **Time left**: That is a timer that shows the player how much time left he has to complete the level.
+
+![](https://i.imgur.com/PkmQozz.png)
+
+1. **Score**: Indicator of how much score we got from an item.
+2. **Item**: In this space we will have the item we have currently equiped.
+_________________________________________________________________________________________________________________________
