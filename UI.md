@@ -6,7 +6,7 @@
 
   * [Demonstration screens](https://github.com/UriKurae/Game_Project/wiki/UI#demonstration-screens)
 
-  * In-game screens
+  * [In-game screens](https://github.com/UriKurae/Game_Project/wiki/UI#in-game-screens)
 
 * HUD Analysis
 
