@@ -11,3 +11,10 @@ The power-ups can be taken when you shoot a balloon and it, randomly, drops a sh
 * Power Wire, a grappling hook that stays attached to the ceiling or block for a short 	period of time. This time can be decreased by rapidly pressing the fire button.
 * Vulcan Missile, a high-caliber gun that works much like a machine gun allowing rapid shots.
 
+There is unlimited ammunition. Other bonuses are: 
+
+* A force field.
+* An hourglass that slows the balls down.
+* A clock which stops the balls for a short time.
+* Dynamite that pops all of the balloons down to their smallest size simultaneously. 
+
