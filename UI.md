@@ -52,3 +52,12 @@ When we are finally playing a level, we will have a screen like this:
 
 ![](https://i.imgur.com/Bjob3Ke.png)
 
+To better understanding of the UI, we decided to frame each element of the screen and number it, the information is the following:
+1. Those are the two players, by default, we will be given the player num. 1, if a friend wants to play with us, he will have to insert an extra coin to play as the player 2, the player two text will blink, that is done like that to attract players.
+2. That's number of lifes we have left, as we can see, they represent the player itself, instead of hearts as many other games do.
+3. This shows the current score that we have.
+4. Information from which level we are currently playing.
+5. Current stage of the level we are playing.
+6. Maximum score achieved on that level.
+7. This is an indicator to show the player that the level is going to start.
+8. That is a timer that shows the player how much time left he has to complete the level.
