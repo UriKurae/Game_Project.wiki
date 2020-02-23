@@ -40,7 +40,7 @@ Pang is a cooperative two-player arcade action videogame. There was a similar mu
 
 ## History
 
-Pang was originally created by Mitchell Corporation in 1989.
+Pang was originally created by Mitchell Corporation in 1989, maybe inspired by the video game Cannon Ball, that was created in 1983 and it was very similar to it.
 
 ![Mitchell Corporation logo](https://github.com/LucasPG14/My-first-project/blob/master/Mitchell%20Corporation.png)
 
