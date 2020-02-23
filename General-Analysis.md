@@ -14,6 +14,8 @@
 
 ## Genre
 
+Pang is a cooperative two-player arcade action videogame. There was a similar much earlier videogame called Cannon Ball made by [Hudson Soft](https://en.wikipedia.org/wiki/Hudson_Soft). This possibly inspired Mitchell Corporation to create Pang.
+
 ## Similar Games
 
 ## Market positioning
