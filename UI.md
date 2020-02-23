@@ -2,7 +2,7 @@
 
 * Game UI
 
-  * Start menu
+  * [Start menu](https://github.com/UriKurae/Game_Project/wiki/UI#start-menu)
 
   * Demonstration screens
 
