@@ -1,7 +1,7 @@
 # Page Content
 
 - Genre
-- Similar games
+-- Similar games
 - Technical profile
 - History
 - Versions of the game
