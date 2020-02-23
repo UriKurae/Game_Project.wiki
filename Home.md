@@ -13,3 +13,20 @@ The game consists of destroying all the balls in the screen with the help of an 
 
 ![](https://static.retrogames.cc/previews/pang.png) ![](https://t.gamesnostalgia.com/screenshots/p/a/pang/main_small.jpg)
 
+## Team Members
+
+Lucas Pérez
+* Gameplay Programmer
+* [Lucas Github](https://github.com/LucasPG14)
+
+David González
+* Q&A
+* [David Github](https://github.com/MagiX7)
+
+Carlos Megía
+* Programmer/Art
+* [Carlos Github](https://github.com/Chuchocoronel)
+
+Oriol Bernal
+* Art
+* [Oriol Github ](https://github.com/UriKurae)
