@@ -28,10 +28,10 @@ The player/s must try to shoot every ball with his arpoon until there is none le
 This game is a one or two player game controlled by joystick or keyboard. Only player 1 can use keyboars (cursor left/right and space). Player 2 must use the joystick in port 1. Player 2 can join the game by pressing the fire button.
 The compatible joysticks are: Sinclair I, Sinclair II and Kempston
 The keyboard controls are: 
-	-Q: Up.
-	- A: Dwn.
-	- O: Left.
-	- P: right.
-	- Space bar: fire
+* Q: Up.
+* A: Dwn.
+* O: Left.
+* P: right.
+* Space bar: fire
 
 
