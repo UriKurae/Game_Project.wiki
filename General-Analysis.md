@@ -1,14 +1,14 @@
 # Page Content
 
-- Genre
-- Similar games
-- Technical profile
-- History
-- Versions of the game
+[- Genre](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#genre)
+[- Similar Games](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#similar-games)
+[- Technical Profile](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#technical-profile)
+[- History](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#history)
+[ - Versions of the game](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#versions-of-the-game)
 
 ## Genre
 
-## Similar Games
+### Similar Games
 
 ## Technical profile
 
