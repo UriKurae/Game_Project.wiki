@@ -1,6 +1,6 @@
 # Page Content
 
-[* Genre](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#genre)
+- Genre
 
 [- Similar Games](https://github.com/UriKurae/Game_Project/wiki/General-Analysis#similar-games)
 
