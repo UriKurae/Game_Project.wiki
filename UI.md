@@ -43,5 +43,9 @@ ________________________________________________________________________________
 
 ## In-game screens
 
-When we start playing we will be presented with a map that resembles the world's map. The UI is pretty basic: A description text at the bottom explaining what to do, the name of the level and its stages in yellow, a number that is a timer to how much time we have left to make a choice and the points represent each locations of the map.
+When we start playing we will be presented with a map that resembles the world's map. The UI is pretty basic: A description text at the bottom explaining what to do, the name of the level and its stages in yellow, a number that is a timer to how much time we have left to make a choice and the points represent each locations of the map. Also at the top left corner of the screen, there is a compass but it has no use at all.
+
 ![](https://i.imgur.com/jjoJZhj.png)  
+_________________________________________________________________________________________________________________________
+
+
