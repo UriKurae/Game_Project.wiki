@@ -48,6 +48,10 @@ When we start playing we will be presented with a map that resembles the world's
 
 ![](https://i.imgur.com/jjoJZhj.png)  
 _________________________________________________________________________________________________________________________
+This is what we will be shown when we play a level, of course we have a lot of levels and stages but this is how the level  M.T Fuji looks like for example: 
+
+![](https://i.imgur.com/2TKVLiM.png)
+_________________________________________________________________________________________________________________________
 # Heads Up Display (HUD) analysis
 
 When we are finally playing a level, we will have a screen like this:
