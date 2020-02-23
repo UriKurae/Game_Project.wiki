@@ -4,7 +4,7 @@
 
   * [Start menu](https://github.com/UriKurae/Game_Project/wiki/UI#start-menu)
 
-  * Demonstration screens
+  * [Demonstration screens](https://github.com/UriKurae/Game_Project/wiki/UI#demonstration-screens)
 
   * In-game screens
 
