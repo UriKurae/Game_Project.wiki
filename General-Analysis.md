@@ -74,6 +74,8 @@ MotherBoard of Pang
 
   - Two buttons
 
+![](https://github.com/LucasPG14/My-first-project/blob/master/pang3.jpg)
+
 ## History
 
 Pang was originally created by Mitchell Corporation in 1989, maybe inspired by the video game Cannon Ball, that was created in 1983 and it was very similar to it.
