@@ -40,7 +40,7 @@ The player must try to shoot every ball with his arpoon until there is none left
 
 * Levels: by passing levels, its difficulty will increase. With that you can prove your skills. 
 * Shooting: you can only shoot upwards.
-* Boosters: boosts are dropped sometimes to make things easier for a little peroid of time. For example the Power Wire (see the photography at the beggining).
+* Boosters: boosts are dropped sometimes to make things easier for a little peroid of time. For example the "Double Wire" (see the photography at the beggining).
 
 ## Controls
 This game is a one or two player game controlled by joystick or keyboard. Only player 1 can use keyboard (cursor left/right and space). Player 2 must use the joystick in port 1. Player 2 can join the game by pressing the fire button.
