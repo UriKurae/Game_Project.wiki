@@ -64,7 +64,7 @@ This was the hardware that Pang used:
 
   - Two buttons
 
-### Printed Circuit Board
+#### Printed Circuit Board
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/FWnEv-2.jpg)
 
 ## History
