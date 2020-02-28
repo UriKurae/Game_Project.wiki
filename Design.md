@@ -8,10 +8,7 @@ The difficulty gets incremented by passing the levels and things such as platfor
 The power-ups can be taken when you shoot a balloon and it, randomly, drops a shield or a gun such as: 
 
 * Double Wire, a twin harpoon that allows two shots at once.
-
-![] (https://raw.githubusercontent.com/vicboma1/PangGame/master/assets/ladder_05.gif)
-
-![](https://github.com/vicboma1/PangGame/raw/master/assets/dynamite.gif)
+![](
 
 * Power Wire, a grappling hook that stays attached to the ceiling or block for a short 	period of time. This time can be decreased by rapidly pressing the fire button.
 
@@ -27,6 +24,7 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 * An hourglass that slows the balls down.
 * A clock which stops the balls for a short time.
 * Dynamite that pops all of the balloons down to their smallest size simultaneously. 
+https://github.com/vicboma1/PangGame/raw/master/assets/dynamite.gif
 
 ### Blocks
 
