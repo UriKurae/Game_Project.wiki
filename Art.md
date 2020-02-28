@@ -1,32 +1,32 @@
-#Page Content
+# Page Content
 
--[Mood Analysis]()
+- [Mood Analysis]()
 
--[Concept Art]()
+- [Concept Art]()
 
--[Game Manual for Pang]()
+- [Game Manual for Pang]()
 
--[Level Art]()
+- [Level Art]()
 
-  -[Stage 1: Mt. Fuji]()
+  - [Stage 1: Mt. Fuji]()
 
-  -[Stage 2: Mt. Keirin]()
+  - [Stage 2: Mt. Keirin]()
 
-  -[Stage 3: Emerald Temple]()
+  - [Stage 3: Emerald Temple]()
 
-  -[Stage 4: Ankor Watt]()
+  - [Stage 4: Ankor Watt]()
 
-  -[Stage 5: Australia]()
+  - [Stage 5: Australia]()
 
-  -[Stage 6: Taj Mahal]()
+  - [Stage 6: Taj Mahal]()
 
-  -[Stage 7: Leningrad]()
+  - [Stage 7: Leningrad]()
 
-  -[Stage 8: Paris]()
+  - [Stage 8: Paris]()
 
-  -[Stage 9: London]()
+  - [Stage 9: London]()
 
-  -[Stage 10: Barcelona]()
+  - [Stage 10: Barcelona]()
 
 # Mood Analysis
 
