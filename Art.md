@@ -65,3 +65,8 @@ In this stage, we are playing in Paris. The stage shows the city of Paris at the
 ## Stage 9: London
 
 We are playing in London in this stage. The stage wants to focus on a bridge since all the far distance has some blue colors that represent that they're far away, but you can clearly see the Big Ben at the right. Maybe the colors for this stage are pretty bad since by having those colors, day time feels like is night time. The stage has 3 levels: Day time, sunset and night time.
+
+## Stage 10: Barcelona
+
+We are playing in Barcelona in this stage, we find a lake that doesn't reflect the monument in the screen. The big protagonist of this stage is the "Sagrada Familia". There are also a lot of trees and this stage is very colorful but the Sagrada familia. The stage has 3 levels: Day, sunset, night time.
+
