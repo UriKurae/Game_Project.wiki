@@ -44,15 +44,19 @@ Cannon Ball is an arcade video game created by [Hudson Soft](https://en.wikipedi
 
 This was the hardware that Pang used:
 
- -**CPU**: Zilog Z80(Encrypted Kabuki Model)
+- **CPU**: Zilog Z80(Encrypted Kabuki Model)
 
- -**Memory**:
+- **Memory**:
 
- -**Sound chip**:
+- **Sound chip**: MSM6295 @8kHz and YM2413 @3.579545MHz
 
- -**Monitor**:
+- **Monitor**
 
-   -**Orientation**:
+  - Orientation: Horizontal
+
+  - Type: Raster
+
+- **Controls**:
 
 ## History
 
