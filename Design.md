@@ -8,7 +8,7 @@ The difficulty gets incremented by passing the levels and things such as platfor
 The power-ups can be taken when you shoot a balloon and it, randomly, drops a shield or a gun such as: 
 
 * Double Wire, a twin harpoon that allows two shots at once.
-![](
+![](https://www.google.com/search?q=pang+double+wire&rlz=1C1CHBF_esES890ES890&sxsrf=ALeKk00huXYbbsGIibrVlC9L5rcAg3iBdQ:1582912013104&tbm=isch&source=iu&ictx=1&fir=oHz-g8oXGJONeM%253A%252CG4T9mJ1tXccntM%252C_&vet=1&usg=AI4_-kRqYK1EYiJIOHGOUK585SMn6m-P2Q&sa=X&ved=2ahUKEwial4Hi5vTnAhWnBGMBHZxIAsAQ9QEwAHoECAcQBQ#imgrc=oHz-g8oXGJONeM:)
 
 * Power Wire, a grappling hook that stays attached to the ceiling or block for a short 	period of time. This time can be decreased by rapidly pressing the fire button.
 
