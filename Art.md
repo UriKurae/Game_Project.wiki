@@ -17,6 +17,8 @@ We could not find a lot of images since there is not a lot of concept art relate
 
 Lucky of us, we managed to find the manual for the 1989's version, the only bad thing that happens, is that it's written in Japanese, and because of that, and sadly, we do not understand Japanese language...
 
+![](https://i.imgur.com/0lQWraf.png)
+
 ![](https://i.imgur.com/n3B0vTs.png)
 
 ![](https://i.imgur.com/2gI3tvQ.png)
