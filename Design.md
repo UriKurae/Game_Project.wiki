@@ -42,6 +42,12 @@ The player must try to shoot every ball with his arpoon until there is none left
 * Shooting: you can only shoot upwards.
 * Boosters: boosts are dropped sometimes to make things easier for a little peroid of time. For example the "Double Wire" (see the photography at the beggining).
 
+## Monsters
+By passing the levels, some creatures will appear.
+The 
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/vwXrqc7/pang-mosnters.jpg" alt="pang-mosnters" border="0"></a>
+
 ## Controls
 This game is a one or two player game controlled by joystick or keyboard. Only player 1 can use keyboard (cursor left/right and space). Player 2 must use the joystick in port 1. Player 2 can join the game by pressing the fire button.
 The compatible joysticks are: Sinclair I, Sinclair II and Kempston
