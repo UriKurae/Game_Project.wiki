@@ -28,7 +28,7 @@
 
   - [Stage 10: Barcelona](https://github.com/UriKurae/Game_Project/wiki/Art#stage-10-barcelona)
 
-  - [Stage 11: Athenas](https://github.com/UriKurae/Game_Project/wiki/Art#stage-11-athenas)
+  - [Stage 11: Athens](https://github.com/UriKurae/Game_Project/wiki/Art#stage-11-athenas)
 
   - [Stage 12: Egypt](https://github.com/UriKurae/Game_Project/wiki/Art#stage-12-egypt)
 
@@ -36,9 +36,9 @@
 
   - [Stage 14: New York](https://github.com/UriKurae/Game_Project/wiki/Art#stage-14-new-york)
 
-  - [Stage 15: Mayan Ruins](https://github.com/UriKurae/Game_Project/wiki/Art#stage-15-mayan-ruins)
+  - [Stage 15: Mayan](https://github.com/UriKurae/Game_Project/wiki/Art#stage-15-mayan-ruins)
 
-  - [Stage 16: Antarctica](https://github.com/UriKurae/Game_Project/wiki/Art#stage-16-antarctica)
+  - [Stage 16: Antartica](https://github.com/UriKurae/Game_Project/wiki/Art#stage-16-antarctica)
 
   - [Stage 17: Easter Island](https://github.com/UriKurae/Game_Project/wiki/Art#stage-17-easter-island)
 
@@ -114,9 +114,9 @@ We are playing in London in this stage. The stage wants to focus on a bridge sin
 
 We are playing in Barcelona in this stage, we find a lake that doesn't reflect the monument in the screen. The big protagonist of this stage is the "Sagrada Familia". There are also a lot of trees and this stage is very colorful but the Sagrada familia. The stage has 3 levels: Day, sunset, night time.
 
-### Stage 11: Athenas
+### Stage 11: Athens
 
-In this stage, we are playing in Athenas. We can observe that there are trees and a little mountain on the background. On the top of this little mountain, we can see the famous Parthenon of Athenas. We see that in this stage, the colors are so dark. The stage has 3 levels: Day, sunset and night time.
+In this stage, we are playing in Athens. We can observe that there are trees and a little mountain on the background. On the top of this little mountain, we can see the famous Parthenon of Athens. We see that in this stage, the colors are so dark. The stage has 3 levels: Day, sunset and night time.
 
 ### Stage 12: Egypt
 
@@ -130,13 +130,13 @@ In this stage, we are playing in Kenya. We can appreciate a mountain with a lot 
 
 We are playing in New York in this stage. We find the city of New York as a background, but the most important building we can see is the famous Statue of Liberty. We can observe also some green grass at the bottom and a little wall, because the real Statue of Liberty it is located in a island. The stage has 3 levels: Day, sunset and night time.
 
-### Stage 15: Mayan Ruins
+### Stage 15: Mayan
 
 In this stage, we are playing in the Mayan Ruins. We can see the famous Temple of Kukulcan and around it there are lot of grass and some rocks, same as in the real life. The stage has 3 levels: Day, sunset and night time.
 
-### Stage 16: Antarctica
+### Stage 16: Antartica
 
-We are playing in Antarctica in this stage. We can see lot of ice shelfs and at the bottom of the image we can see a different blue color compared with the color of the ice shelfs. Maybe it tries to represent the ocean so far away. The stage has 3 levels: Day, sunset and night time.
+We are playing in Antartica in this stage. We can see lot of ice shelfs and at the bottom of the image we can see a different blue color compared with the color of the ice shelfs. Maybe it tries to represent the ocean so far away. The stage has 3 levels: Day, sunset and night time.
 
 ### Stage 17: Easter Island
 
