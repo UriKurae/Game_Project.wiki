@@ -52,6 +52,8 @@ This was the hardware that Pang used:
 
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/FWnEv-2.jpg)
 
+MotherBoard of Pang
+
 - **Monitor**
 
   - Orientation: Horizontal
