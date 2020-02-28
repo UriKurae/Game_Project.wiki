@@ -5,7 +5,7 @@ Pang is a pixel based videogame that takes place in different places of the worl
 
 ## Concept art
 
-We could not find a lot of images since there is not a lot of concept art related to this game we could find, but here are some images we found on the internet related to the game
+We could not find a lot of images since there is not a lot of concept art related to this game we could find, but here are some images we found on the internet related to the game. The concept art itself is pretty similar to the serie Dragon Ball, even in-game there's a scene where it appears a kid very similar to Gohan from Dragon Ball.
 
 ![](https://i.imgur.com/9OQKJfu.png)
 
