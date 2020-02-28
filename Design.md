@@ -24,6 +24,7 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 * An hourglass that slows the balls down.
 * A clock which stops the balls for a short time.
 * Dynamite that pops all of the balloons down to their smallest size simultaneously. 
+
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/dynamite.gif)
 
 ### Blocks
