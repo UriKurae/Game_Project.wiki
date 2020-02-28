@@ -58,7 +58,7 @@ MotherBoard of Pang
 
   - Orientation: Horizontal
 
-  - Type: Raster(Standard resolution)
+  - Type: [Raster](https://en.wikipedia.org/wiki/Raster_graphics)(Standard resolution)
   
   - Resolution: 384x240
 
