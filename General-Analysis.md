@@ -63,6 +63,7 @@ This was the hardware that Pang used:
   - Joystick(Four directions)
 
   - Two buttons
+![](https://github.com/vicboma1/PangGame/raw/master/assets/FWnEv-2.jpg)
 
 ## History
 
