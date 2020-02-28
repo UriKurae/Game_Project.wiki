@@ -8,7 +8,7 @@ The difficulty gets incremented by passing the levels and things such as platfor
 The power-ups can be taken when you shoot a balloon and it, randomly, drops a shield or a gun such as: 
 
 * Double Wire, a twin harpoon that allows two shots at once.
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fgamingpicks.wordpress.com%2F2014%2F05%2F31%2Fclassic-games-pang-arcade-1989%2F&psig=AOvVaw1fOIEmEaBSnqyNq9ZLSh5c&ust=1582998451316000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCLjWiPLm9OcCFQAAAAAdAAAAABAD)
+![](https://gamingpicks.files.wordpress.com/2014/04/pang_02.jpg?w=300&h=240)
 
 * Power Wire, a grappling hook that stays attached to the ceiling or block for a short 	period of time. This time can be decreased by rapidly pressing the fire button.
 
