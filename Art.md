@@ -5,6 +5,10 @@ Pang is a pixel based videogame that takes place in different places of the worl
 
 ## Concept art
 
-There is not a lot of concept art related to this game we could find, but here are some images we found on the internet: 
+We could not find a lot of images since there is not a lot of concept art related to this game we could find, but here are some images we found on the internet related to the game
 
 ![](https://i.imgur.com/9OQKJfu.png)
+
+![](https://i.imgur.com/KvSgqJu.png)
+
+![](https://i.imgur.com/kJhgiX1.png)
