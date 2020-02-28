@@ -28,6 +28,20 @@
 
   - [Stage 10: Barcelona](https://github.com/UriKurae/Game_Project/wiki/Art#stage-10-barcelona)
 
+  - [Stage 11: Athenas](https://github.com/UriKurae/Game_Project/wiki/Art#stage-11-athenas)
+
+  - [Stage 12: Egypt](https://github.com/UriKurae/Game_Project/wiki/Art#stage-12-egypt)
+
+  - [Stage 13: Kenya](https://github.com/UriKurae/Game_Project/wiki/Art#stage-13-kenya)
+
+  - [Stage 14: New York](https://github.com/UriKurae/Game_Project/wiki/Art#stage-14-new-york)
+
+  - [Stage 15: Mayan Ruins](https://github.com/UriKurae/Game_Project/wiki/Art#stage-15-mayan-ruins)
+
+  - [Stage 16: Antarctica](https://github.com/UriKurae/Game_Project/wiki/Art#stage-16-antarctica)
+
+  - [Stage 17: Easter Island](https://github.com/UriKurae/Game_Project/wiki/Art#stage-17-easter-island)
+
 # Mood Analysis
 
 Pang is a pixel based videogame that takes place in different places of the world, so we could say it happens in a modern time, probably at the same age of the videogame (1989). By having different famous places in the game, and also by having the player dressed with jungle costume, the art makes us feel like we are in an adventure game, travelling to different places of the world.
