@@ -34,10 +34,12 @@ The player must try to shoot every ball with his arpoon until there is none left
 
 ### Mechanics
 * Points: for each balloon you shot, you will get a determinated amount of points. Bigger the balloon, bigger the amount of points: 
-   * Very big balloons: 100 points
-   * Big balloons: 200 points
-   * Small balloons: 300 points
-   * Very small balloons: 400 points
+   * Very big balloons: 100 points.
+   * Big balloons: 200 points.
+   * Small balloons: 300 points.
+   * Very small balloons: 400 points.
+
+
 If you continuously shoot the same size balloons you will receive bonus points. Bonus points are also awarded for remaining time at the end of a level. 
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/HYRb07G/Arcade-Pang-Buster-Bros-Pomping-World-Balloons.png" alt="Arcade-Pang-Buster-Bros-Pomping-World-Balloons" border="0"></a>
