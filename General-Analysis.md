@@ -50,6 +50,8 @@ This was the hardware that Pang used:
 
 - **Sound chip**: MSM6295 @8kHz and YM2413 @3.579545MHz
 
+![](https://github.com/vicboma1/PangGame/raw/master/assets/FWnEv-2.jpg)
+
 - **Monitor**
 
   - Orientation: Horizontal
@@ -67,10 +69,6 @@ This was the hardware that Pang used:
   - Joystick(Four directions)
 
   - Two buttons
-
-
-### Printed Circuit Board
-![](https://github.com/vicboma1/PangGame/raw/master/assets/FWnEv-2.jpg)
 
 ## History
 
