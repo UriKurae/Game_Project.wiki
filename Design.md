@@ -11,6 +11,8 @@ The power-ups can be taken when you shoot a balloon and it, randomly, drops a sh
 
 ![] (https://raw.githubusercontent.com/vicboma1/PangGame/master/assets/ladder_05.gif)
 
+![](https://github.com/vicboma1/PangGame/raw/master/assets/dynamite.gif)
+
 * Power Wire, a grappling hook that stays attached to the ceiling or block for a short 	period of time. This time can be decreased by rapidly pressing the fire button.
 
 ![](https://gamingpicks.files.wordpress.com/2014/04/pang_03.jpg?w=300&h=240)
