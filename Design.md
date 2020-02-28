@@ -27,8 +27,7 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 
 ### Blocks
 
-![](https://github.com/vicboma1/PangGame/blob/master/README.md#powerups.gif)
-
+![](https://github.com/vicboma1/PangGame/raw/master/assets/ladder_05.gif)
 ## Gameplay
 The player must try to shoot every ball with his arpoon until there is none left. Sometimes the player will need to climb or go down stairs to not die. Also he must be aware of the creatures: birds, robots and crabs, not all of them will help him.
 
