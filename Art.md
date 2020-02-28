@@ -117,3 +117,13 @@ In this stage, we are playing in Kenya. We can appreciate a mountain with a lot 
 We are playing in New York in this stage. We find the city of New York as a background, but the most important building we can see is the famous Statue of Liberty. We can observe also some green grass at the bottom and a little wall, because the real Statue of Liberty it is located in a island. The stage has 3 levels: Day, sunset and night time.
 
 ### Stage 15: Mayan Ruins
+
+In this stage, we are playing in the Mayan Ruins. We can see the famous Temple of Kukulcan and around it there are lot of grass and some rocks, same as in the real life. The stage has 3 levels: Day, sunset and night time.
+
+### Stage 16: Antarctica
+
+We are playing in Antarctica in this stage. We can see lot of ice shelfs and at the bottom of the image we can see a different blue color compared with the color of the ice shelfs. Maybe it tries to represent the ocean so far away. The stage has 3 levels: Day, sunset and night time.
+
+### Stage 17: Easter Island
+
+In this stage, we are playing in the Easter Island. We can see a terrain full of dirt and at the left side we can appreciate the moais(monolithic human figures). This stage is the only one that only has 2 levels: Day and night time.
