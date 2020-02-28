@@ -36,7 +36,7 @@ The player must try to shoot every ball with his arpoon until there is none left
    * Small balloons: 300 points
    * Very small balloons: 400 points
 
-![](https://www.spriters-resource.com/download/59986/)
+![](https://ibb.co/wC8PTyp)
 
 * Levels: by passing levels, its difficulty will increase. With that you can prove your skills. 
 
