@@ -58,6 +58,12 @@ This was the hardware that Pang used:
 
 - **Controls**:
 
+  - For two players
+
+  - Joystick(Four directions)
+
+  - Two buttons
+
 ## History
 
 Pang was originally created by Mitchell Corporation in 1989, maybe inspired by the video game Cannon Ball, that was created in 1983 and it was very similar to it.
