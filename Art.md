@@ -20,3 +20,7 @@ Lucky of us, we managed to find the manual for the 1989's version, the only bad 
 ![](https://i.imgur.com/n3B0vTs.png)
 
 ![](https://i.imgur.com/2gI3tvQ.png)
+
+![](https://i.imgur.com/g74ptYB.png)
+
+![](https://i.imgur.com/BdvFr05.png)
