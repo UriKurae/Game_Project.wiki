@@ -90,7 +90,7 @@ The arcade version was released by Mitchell Corporation in Japan and Europe. In 
 
 The version for the TurboGrafx-CD was released by _Hudson Soft_, also there was a version for the Game Boy released by _Hudson Soft_. It was released for the Commodere 64, Commodore Amiga, ZX Spectrum, Amstrad CPC, Atari ST and PCs by _Ocean Software_, and only in Europe. The versions for the Commodore 64 and Amstrad CPC were only available in cartridge. 
 
-After Pang, there were 3 more Pang games. Mitchell Corporation wants to make a continuation of Pang, so in 1990, they realised Super Pang!, that it's the most famous game of the saga and the most remembered. 
+After Pang, there were 3 more Pang games. Mitchell Corporation wants to make a continuation of Pang, so in 1990, they realised [Super Pang!](https://en.wikipedia.org/wiki/Super_Buster_Bros.), that it's the most famous game of the saga and the most remembered. 
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/superpang.jpg)
 
