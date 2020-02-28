@@ -26,3 +26,13 @@ Lucky of us, we managed to find the manual for the 1989's version, the only bad 
 ![](https://i.imgur.com/g74ptYB.png)
 
 ![](https://i.imgur.com/BdvFr05.png)
+
+## Level art
+
+### Stage 1: Mt. Fuji
+
+In this stage, we find ourselves playing in Japan, we are in what it seems to be a meadow and we can see mountains in the distance. The use of different shades make us feel distance between mountains. The stage has 3 levels: Day, sunset and night.
+
+### Stage 2: Mt. Keirin 
+
+This time, we are playing in China at this stage, we also can see mountains and some of them with very depth, but the difference is that Mt. Fuji was a snow mountain and this is what appears to be more green, with also a lake at the very bottom of the screen. If you pay attention, you can see the reflexion of some of the mountains in the lake. Also, like Mt. Fuji, there are 3 levels for this stage: Day, sunset and night.
