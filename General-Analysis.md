@@ -34,7 +34,7 @@ In Pang, there are differents stages and the player has to complete them to arri
 
 ### Cannon Ball
 
-Cannon Ball is an arcade video game created by [Hudson Soft](https://en.wikipedia.org/wiki/Hudson_Soft) in 1983.
+Cannon Ball is an arcade video game created by [Hudson Soft](https://en.wikipedia.org/wiki/Hudson_Soft) in 1983. This videogame was realised before than Pang, so, some people think that Mitchell Corporation make Pang, getting inspired by Cannon Ball. 
 
 ![CannonBall](https://github.com/LucasPG14/My-first-project/blob/master/Cannon%20Ball%202.png)
 
