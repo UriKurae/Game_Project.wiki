@@ -100,3 +100,20 @@ We are playing in London in this stage. The stage wants to focus on a bridge sin
 
 We are playing in Barcelona in this stage, we find a lake that doesn't reflect the monument in the screen. The big protagonist of this stage is the "Sagrada Familia". There are also a lot of trees and this stage is very colorful but the Sagrada familia. The stage has 3 levels: Day, sunset, night time.
 
+### Stage 11: Athenas
+
+In this stage, we are playing in Athenas. We can observe that there are trees and a little mountain on the background. On the top of this little mountain, we can see the famous Parthenon of Athenas. We see that in this stage, the colors are so dark. The stage has 3 levels: Day, sunset and night time.
+
+### Stage 12: Egypt
+
+We are playing in Egypt in this stage. We see that in the background, there are the famous Egyptian Pyramids and also the Great Sphinx of Giza. On the right side, at the bottom, we can observe some buildings, simulating a city there. The stage has 3 levels: Day, sunset and night time.
+
+### Stage 13: Kenya
+
+In this stage, we are playing in Kenya. We can appreciate a mountain with a lot of snow around. Also we can see a forest with lot of green trees and also trees without leaves. The stage has 3 levels: Day, sunset and night time.
+
+### Stage 14: New York
+
+We are playing in New York in this stage. We find the city of New York as a background, but the most important building we can see is the famous Statue of Liberty. We can observe also some green grass at the bottom and a little wall, because the real Statue of Liberty it is located in a island. The stage has 3 levels: Day, sunset and night time.
+
+### Stage 15: Mayan Ruins
