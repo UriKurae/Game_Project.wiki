@@ -42,6 +42,14 @@ Cannon Ball is an arcade video game created by [Hudson Soft](https://en.wikipedi
 
 ## Technical profile
 
+This was the hardware that Pang used:
+
+ -*CPU*: Zilog Z80(Encrypted Kabuki Model)
+ -*Memory*:
+ -*Sound chip*:
+ -*Monitor*:
+   -*Orientation*
+
 ## History
 
 Pang was originally created by Mitchell Corporation in 1989, maybe inspired by the video game Cannon Ball, that was created in 1983 and it was very similar to it.
