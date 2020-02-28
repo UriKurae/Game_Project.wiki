@@ -41,32 +41,32 @@ This time, we are playing in China at this stage, we also can see mountains and 
 
 This stage is different that both stages 1 and 2 we explained before. This time we are at Bangkok, in Thailand. This time we don't have a mountain, but instead, we are presented with a great palace that has brown and yellowish colors. It is surrounded by what it seems a green yard. This stage also has 3 levels: Day, sunset and night.
 
-## Stage 4: Ankor Watt 
+### Stage 4: Ankor Watt 
 
 In this stage, we see a temple in what it seems a jungle surrounded by a lake. The temple seems a bit desaturated. If you pay attention, near the end of the lake, you can see some ruins and destroyed walls. Also the lake reflects the temple and some trees from the jungle. This stage includes day, sunset and night time.  
 
-## Stage 5: Australia
+### Stage 5: Australia
 
 This Stage is very beautiful, it actually reminds you a lot to Australia, there is a big mountain at the distance, but near the player, you can see a big brown/yellow esplanade and a lot of trees where the shadowing could let the player think there's a wild animal hiding there. The stage has 3 levels: Day, sunset and night time.
 
-## Stage 6: Taj Mahal
+### Stage 6: Taj Mahal
 
 We find ourselves playing In India at this stage. The stage shows a monument, (Taj Mahal) which is a very important monument from India. In our opinion, this level has a lot of things: You can see the sky with clouds, the palace has a good usage of shadows and lights making you feel the distance between objects, and there is also a river here you can see the reflection of the palace. The stage has 3 levels: Day, sunset and night time.
 
-## Stage 7: Leningrad
+### Stage 7: Leningrad
 
 This stage occurs in Leningrad. This stage has a lot of details, the floor itself seems like we are in heaven, since there is a floor of clouds. At the left you can see a monument of a guy and a horse that, judging by the colors used (Gray and gold), seems like a silver and gold statue. You can also see a golden palace with some also green trees at the bottom of this one. The stage has 3 levels: Day, sunset and night time.
 
 
-## Stage 8: Paris
+### Stage 8: Paris
 
 In this stage, we are playing in Paris. The stage shows the city of Paris at the left, some buildings that in our opinion feel a bit "boring" because the colors are very monotonous. The player finds himself playing on what it seems to be a road to the monument Arc de Triomphe. The stage itself has some "Blue" screen for some reason. The stage has 3 levels: day, sunset and night time.
 
-## Stage 9: London
+### Stage 9: London
 
 We are playing in London in this stage. The stage wants to focus on a bridge since all the far distance has some blue colors that represent that they're far away, but you can clearly see the Big Ben at the right. Maybe the colors for this stage are pretty bad since by having those colors, day time feels like is night time. The stage has 3 levels: Day time, sunset and night time.
 
-## Stage 10: Barcelona
+### Stage 10: Barcelona
 
 We are playing in Barcelona in this stage, we find a lake that doesn't reflect the monument in the screen. The big protagonist of this stage is the "Sagrada Familia". There are also a lot of trees and this stage is very colorful but the Sagrada familia. The stage has 3 levels: Day, sunset, night time.
 
