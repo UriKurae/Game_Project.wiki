@@ -26,6 +26,7 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/dynamite.gif)
 
 ### Blocks
+Blocks are solid objects. Some of them can be broken by shooting at them. Others only serve to walk on it. 
 
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/ladder_05.gif)
 ## Gameplay
