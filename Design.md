@@ -63,10 +63,10 @@ The keyboard controls are:
 * P: right.
 * Space bar: fire
 
+###Controller
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/pang.png)
 
 ## Printed Circuit Board
-
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/FWnEv-2.jpg)
 
 
