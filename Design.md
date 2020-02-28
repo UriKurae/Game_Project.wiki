@@ -33,6 +33,8 @@ The player must try to shoot every ball with his arpoon until there is none left
 * Points: for each balloon u shot, u will get a determinated amount of points: 
    * Very big balloons: 100 points
    * Big balloons: 200 points
+   * Small balloons: 300 points
+   * Very small balloons: 400 points
 
 ## Controls
 This game is a one or two player game controlled by joystick or keyboard. Only player 1 can use keyboars (cursor left/right and space). Player 2 must use the joystick in port 1. Player 2 can join the game by pressing the fire button.
