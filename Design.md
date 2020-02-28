@@ -59,15 +59,14 @@ This game is a one or two player game controlled by joystick or keyboard. Only p
 The compatible joysticks are: Sinclair I, Sinclair II and Kempston
 The keyboard controls are: 
 * Q: Up.
-* A: Dwn.
+* A: Down.
 * O: Left.
-* P: right.
+* P: Right.
 * Space bar: fire
 
 ### Controller
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/pang.png)
 
-## Printed Circuit Board
-![](https://github.com/vicboma1/PangGame/raw/master/assets/FWnEv-2.jpg)
+
 
 
