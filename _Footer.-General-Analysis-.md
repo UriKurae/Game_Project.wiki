@@ -1,1 +1,1 @@
-gddfsds
+Go [UP](https://github.com/UriKurae/Game_Project/wiki) or go to the next [PARAGRAPH](https://github.com/UriKurae/Game_Project/wiki/General-Analysis).
