@@ -1,1 +1,0 @@
-Go UP or Return HOME
