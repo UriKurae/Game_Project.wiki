@@ -64,6 +64,8 @@ MotherBoard of Pang
 
   - CRT: 15kHz
 
+![](https://github.com/LucasPG14/My-first-project/blob/master/maxresdefault.jpg)
+
 - **Controls**:
 
   - For two players
