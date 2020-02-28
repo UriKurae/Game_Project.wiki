@@ -1,32 +1,32 @@
 # Page Content
 
-- [Mood Analysis]()
+- [Mood Analysis](https://github.com/UriKurae/Game_Project/wiki/Art#mood-analysis)
 
-- [Concept Art]()
+- [Concept Art](https://github.com/UriKurae/Game_Project/wiki/Art#concept-art)
 
-- [Game Manual for Pang]()
+- [Game Manual for Pang](https://github.com/UriKurae/Game_Project/wiki/Art#game-manual-for-pang)
 
-- [Level Art]()
+- [Level Art](https://github.com/UriKurae/Game_Project/wiki/Art#level-art)
 
-  - [Stage 1: Mt. Fuji]()
+  - [Stage 1: Mt. Fuji](https://github.com/UriKurae/Game_Project/wiki/Art#stage-1-mt-fuji)
 
-  - [Stage 2: Mt. Keirin]()
+  - [Stage 2: Mt. Keirin](https://github.com/UriKurae/Game_Project/wiki/Art#stage-2-mt-keirin)
 
-  - [Stage 3: Emerald Temple]()
+  - [Stage 3: Emerald Temple](https://github.com/UriKurae/Game_Project/wiki/Art#stage-3-emerald-temple)
 
-  - [Stage 4: Ankor Watt]()
+  - [Stage 4: Ankor Watt](https://github.com/UriKurae/Game_Project/wiki/Art#stage-4-ankor-watt)
 
-  - [Stage 5: Australia]()
+  - [Stage 5: Australia](https://github.com/UriKurae/Game_Project/wiki/Art#stage-5-australia)
 
-  - [Stage 6: Taj Mahal]()
+  - [Stage 6: Taj Mahal](https://github.com/UriKurae/Game_Project/wiki/Art#stage-6-taj-mahal)
 
-  - [Stage 7: Leningrad]()
+  - [Stage 7: Leningrad](https://github.com/UriKurae/Game_Project/wiki/Art#stage-7-leningrad)
 
-  - [Stage 8: Paris]()
+  - [Stage 8: Paris](https://github.com/UriKurae/Game_Project/wiki/Art#stage-8-paris)
 
-  - [Stage 9: London]()
+  - [Stage 9: London](https://github.com/UriKurae/Game_Project/wiki/Art#stage-9-london)
 
-  - [Stage 10: Barcelona]()
+  - [Stage 10: Barcelona](https://github.com/UriKurae/Game_Project/wiki/Art#stage-10-barcelona)
 
 # Mood Analysis
 
