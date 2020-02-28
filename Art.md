@@ -43,6 +43,10 @@ This stage is different that both stages 1 and 2 we explained before. This time 
 
 ## Stage 4: Ankor Watt 
 
-In this stage, we see a temple in what it seems a jungle surrounded by a lake. The temple seems a bit desaturated. If you pay attention, near the end of the lake, you can see some ruins and destroyed walls. Also the lake reflects the temple and some trees from the jungle. This level includes day, sunset and night time.  
+In this stage, we see a temple in what it seems a jungle surrounded by a lake. The temple seems a bit desaturated. If you pay attention, near the end of the lake, you can see some ruins and destroyed walls. Also the lake reflects the temple and some trees from the jungle. This stage includes day, sunset and night time.  
 
-## Stage 5: Ankor Watt 
+## Stage 5: Australia
+
+This level is very beautiful, it actually reminds you a lot to Australia, there is a big mountain at the distance, but near the player, you can see a big brown/yellow esplanade and a lot of trees where the shadowing could let the player think there's a wild animal hiding there. The stage has 3 levels: Day, sunset and night time.
+
+## Stage 6: 
