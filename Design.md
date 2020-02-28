@@ -40,7 +40,6 @@ The player must try to shoot every ball with his arpoon until there is none left
    * Very small balloons: 400 points
 If you continuously shoot the same size balloons you will receive bonus points. Bonus points are also awarded for remaining time at the end of a level. 
 
-
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/HYRb07G/Arcade-Pang-Buster-Bros-Pomping-World-Balloons.png" alt="Arcade-Pang-Buster-Bros-Pomping-World-Balloons" border="0"></a>
 
 * Levels: by passing levels, its difficulty will increase. With that you can prove your skills. 
