@@ -36,3 +36,13 @@ In this stage, we find ourselves playing in Japan, we are in what it seems to be
 ### Stage 2: Mt. Keirin 
 
 This time, we are playing in China at this stage, we also can see mountains and some of them with very depth, but the difference is that Mt. Fuji was a snow mountain and this is what appears to be more green, with also a lake at the very bottom of the screen. If you pay attention, you can see the reflexion of some of the mountains in the lake. Also, like Mt. Fuji, there are 3 levels for this stage: Day, sunset and night.
+
+### Stage 3: Emerald Temple
+
+This stage is different that both stages 1 and 2 we explained before. This time we are at Bangkok, in Thailand. This time we don't have a mountain, but instead, we are presented with a great palace that has brown and yellowish colors. It is surrounded by what it seems a green yard. This stage also has 3 levels: Day, sunset and night.
+
+## Stage 4: Ankor Watt 
+
+In this stage, we see a temple in what it seems a jungle surrounded by a lake. The temple seems a bit desaturated. If you pay attention, near the end of the lake, you can see some ruins and destroyed walls. Also the lake reflects the temple and some trees from the jungle. This level includes day, sunset and night time.  
+
+## Stage 5: Ankor Watt 
