@@ -38,6 +38,9 @@ The player must try to shoot every ball with his arpoon until there is none left
 
 ![](https://www.spriters-resource.com/download/59986/)
 
+* Levels: by passing levels, its difficulty will increase. With that you can prove your skills. 
+
+
 ## Controls
 This game is a one or two player game controlled by joystick or keyboard. Only player 1 can use keyboars (cursor left/right and space). Player 2 must use the joystick in port 1. Player 2 can join the game by pressing the fire button.
 The compatible joysticks are: Sinclair I, Sinclair II and Kempston
