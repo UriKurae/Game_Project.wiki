@@ -47,6 +47,21 @@ In this stage, we see a temple in what it seems a jungle surrounded by a lake. T
 
 ## Stage 5: Australia
 
-This level is very beautiful, it actually reminds you a lot to Australia, there is a big mountain at the distance, but near the player, you can see a big brown/yellow esplanade and a lot of trees where the shadowing could let the player think there's a wild animal hiding there. The stage has 3 levels: Day, sunset and night time.
+This Stage is very beautiful, it actually reminds you a lot to Australia, there is a big mountain at the distance, but near the player, you can see a big brown/yellow esplanade and a lot of trees where the shadowing could let the player think there's a wild animal hiding there. The stage has 3 levels: Day, sunset and night time.
 
-## Stage 6: 
+## Stage 6: Taj Mahal
+
+We find ourselves playing In India at this stage. The stage shows a monument, (Taj Mahal) which is a very important monument from India. In our opinion, this level has a lot of things: You can see the sky with clouds, the palace has a good usage of shadows and lights making you feel the distance between objects, and there is also a river here you can see the reflection of the palace. The stage has 3 levels: Day, sunset and night time.
+
+## Stage 7: Leningrad
+
+This stage occurs in Leningrad. This stage has a lot of details, the floor itself seems like we are in heaven, since there is a floor of clouds. At the left you can see a monument of a guy and a horse that, judging by the colors used (Gray and gold), seems like a silver and gold statue. You can also see a golden palace with some also green trees at the bottom of this one. The stage has 3 levels: Day, sunset and night time.
+
+
+## Stage 8: Paris
+
+In this stage, we are playing in Paris. The stage shows the city of Paris at the left, some buildings that in our opinion feel a bit "boring" because the colors are very monotonous. The player finds himself playing on what it seems to be a road to the monument Arc de Triomphe. The stage itself has some "Blue" screen for some reason. The stage has 3 levels: day, sunset and night time.
+
+## Stage 9: London
+
+We are playing in London in this stage. The stage wants to focus on a bridge since all the far distance has some blue colors that represent that they're far away, but you can clearly see the Big Ben at the right. Maybe the colors for this stage are pretty bad since by having those colors, day time feels like is night time. The stage has 3 levels: Day time, sunset and night time.
