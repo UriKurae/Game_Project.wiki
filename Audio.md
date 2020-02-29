@@ -3,44 +3,43 @@
 All the soundtracks are in .mp3 format audio.
 Check here the music folder
 
-1. Intro 
+* Intro 
 
-2. Title
+* Title
 
-3. Stage 1 
+* Stage 1 
 
-4. Stage 2
+* Stage 2
 
-5. Stage 3
+* Stage 3
 
-6. Stage 4
+* Stage 4
 
-7. Stage 5
+* Stage 5
 
-8. Stage 6
+* Stage 6
 
-9. Stage 7
+* Stage 7
 
-Stage 8
+* Stage 8
 
-Stage 9
+* Stage 9
 
-Stage 10
+* Stage 10
 
-Stage 11
+* Stage 11
 
-Stage 12
+* Stage 12
 
-Stage 13
+* Stage 13
 
-Stage 14
+* Stage 14
 
-Stage 15
+* Stage 15
 
-Stage 16
+* Stage 16
 
-Stage 17
-
+* Stage 17
 
 
 # SFX
@@ -60,7 +59,7 @@ Here is the SFX folder
 
 ## Special Sounds
 ------------------------------------
-* Achieve Points or take Ítems
+* Achieve Points or take Items
 * Hit by enemy (You can't Shoot)
 * Barrier Lost
 * Platform Destroy
