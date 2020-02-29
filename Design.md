@@ -5,7 +5,7 @@ The Buster Brothers must go on a trip to fight against bouncing balloons that ar
 ## Level Analysis
 The game has 50 levels at 17 different real locations as Mount Fuji, Taj Mahal, Paris, Barcelona, New York and London, among others.
 The difficulty gets incremented by passing the levels and things such as platforms on the "sky" appear (few can be broken by shooting them), also animals that can kill you. There are no bosses and the bigger balls bounce more than the little ones.
-The power-ups can be taken when you shoot a balloon and it, randomly, drops a shield or a gun such as: 
+The power-ups can be taken when you shoot a balloon and it, randomly, can drop: 
 
 * Double Wire, a twin harpoon that allows two shots at once.
 ![](https://gamingpicks.files.wordpress.com/2014/04/pang_02.jpg?w=300&h=240)
