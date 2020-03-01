@@ -85,7 +85,7 @@ This are all the sprites of the game Pang.
 
 ### Playable Characters
 
-Click [here]() to see the players sprites.
+Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Movement) to see the players sprites.
 
 ### Objects
 
@@ -95,13 +95,17 @@ Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Balloo
 
 Click [here]() to see the food sprites.
 
-Click [here]() to see Items & Weapons sprites.
+Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Items%26Weapons) to see Items & Weapons sprites.
 
 ### Backgrounds
 
 Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Backgrounds) to see the backgrounds sprites.
 
 Click [here]() to see the foregrounds sprites.
+
+### UI
+
+Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/UI) to see the UI.
 
 ## Level art
 
