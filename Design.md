@@ -63,14 +63,22 @@ If you continuously shoot the same size balloons you will receive bonus points. 
 * Shooting: you can only shoot upwards.
 * Boosters: boosts are dropped sometimes to make things easier for a little peroid of time. For example the "Double Wire" (see the photography at the beggining).
 
-### Monsters
+### Non-Playable Characters
 By passing the levels, some creatures will appear.
 Points are not given by kiling them.
 * Sea Shell: 
-   * If this creature touches you, it prevents you from shooting.
+   * If this creature touches you, it prevents you from shooting. But if you have the shield it doesn't affect you
    * Only walks on the walls, floor, roof and blocks. Sometimes drops itself.
 
-If the yellow bird hits you, also inflicts harm to itself
+* Yellow Bird:
+   * If the yellow bird hits you, also inflicts harm to itself.
+
+
+
+
+
+Also fruits fall from the ceiling. If u take them they will give you extra points.
+
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/vwXrqc7/pang-mosnters.jpg" alt="pang-mosnters" border="0"></a>
 
