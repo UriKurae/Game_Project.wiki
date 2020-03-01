@@ -14,8 +14,7 @@
 
 ## Game Soundtrack
 -------------------
-All the soundtracks are in .mp3 format audio.
-Check here the music folder
+Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtracks) the music folder
 
 * [Title](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Title.wav)
 
@@ -69,30 +68,30 @@ Check here the music folder
 
 ## SFX
 --------------------------------------
-Here are all the sound effects of the game. They are .WAV sound format. If you want there's a folder of all sounds. Only you can hear the sounds downloading from the link.
+Here are all the sound effects of the game. If you want there's a folder with all of them. Only you can hear the sounds downloading from the link.
 
 ### Sound Folder
 ------------------------------------
-Here is the SFX folder
+[Here](https://github.com/UriKurae/Game_Project/tree/master/Sound/FX) is the SFX folder
 
 ### Shoots
 ------------------------------------
-* Shoot Sound (When the player shoot the Normal, Power or Hook Shoot)
-* Hook Shoot Hit (When the Hook Shoot hit the ceiling)
-* Machine Gun Shoot
-* Machine Gun Shoot Hit (When the Machine Gun Shoot hit the ceiling)
+* [Shoot Sound](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/NormalShoot.wav) (When the player shoot the Normal, Power or Hook Shoot)
+* [Hook Shoot Hit](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/HookShoot.wav) (When the Hook Shoot hit the ceiling)
+* [Machine Gun Shoot](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/GunShoot.wav)
+* [Machine Gun Shoot Hit](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/HitGunShoot.wav) (When the Machine Gun Shoot hit the ceiling)
 
 ### Special Sounds
 ------------------------------------
-* Achieve Points or take Items
-* Hit by enemy (You can't Shoot)
-* Barrier Lost
-* Platform Destroy
+* [Achieve Points or take Ítems](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/AchievePoints.wav)
+* [Hit by enemy](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/CantShoot.wav) (You can't Shoot)
+* [Barrier Lost](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/LoseBarrier.wav)
+* [Platform Destroy](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/PlatformDestroy.wav)
 
 ### Death and Enemies
 -------------------------------------
-* Enemy Death
-* Ball Hit
-* Player Death
+* [Enemy Death](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/EnemyDeath.wav)
+* [Ball Hit](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/DestroyBalls.wav)
+* [Player Death](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/Death.wav)
 
 
