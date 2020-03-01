@@ -16,6 +16,10 @@
 
 - [https://en.wikipedia.org/wiki/Raster_graphics](https://en.wikipedia.org/wiki/Raster_graphics)
 
+- [https://en.wikipedia.org/wiki/Yamaha_YM2413](https://en.wikipedia.org/wiki/Yamaha_YM2413)
+
+- [https://vgmrips.net/wiki/Oki_MSM6295](https://vgmrips.net/wiki/Oki_MSM6295)
+
 ## Design
 
 ## UI
