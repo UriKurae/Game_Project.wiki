@@ -1,4 +1,18 @@
-# Game Soundtrack
+# Page Content
+
+- [Game Soundtrack]()
+
+- [SFX]()
+
+  - [Sound Folder]()
+
+  - [Shoots]()
+
+  - [Special Sounds]()
+
+  - [Death and Enemies]()
+
+## Game Soundtrack
 -------------------
 All the soundtracks are in .mp3 format audio.
 Check here the music folder
@@ -42,29 +56,29 @@ Check here the music folder
 * Stage 17
 
 
-# SFX
+## SFX
 --------------------------------------
 Here are all the sound effects of the game. They are .WAV sound format. If you want there's a folder of all sounds. Only you can hear the sounds downloading from the link.
 
-## Sound Folder
+### Sound Folder
 ------------------------------------
 Here is the SFX folder
 
-## Shoots
+### Shoots
 ------------------------------------
 * Shoot Sound (When the player shoot the Normal, Power or Hook Shoot)
 * Hook Shoot Hit (When the Hook Shoot hit the ceiling)
 * Machine Gun Shoot
 * Machine Gun Shoot Hit (When the Machine Gun Shoot hit the ceiling)
 
-## Special Sounds
+### Special Sounds
 ------------------------------------
 * Achieve Points or take Items
 * Hit by enemy (You can't Shoot)
 * Barrier Lost
 * Platform Destroy
 
-## Death and Enemies
+### Death and Enemies
 -------------------------------------
 * Enemy Death
 * Ball Hit
