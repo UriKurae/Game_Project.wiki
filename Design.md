@@ -34,7 +34,7 @@ The power-ups can be taken when you shoot a balloon and it, randomly, can drop:
 
 ![](https://gamingpicks.files.wordpress.com/2014/04/pang_01.jpg?w=300&h=240)
 
-There is unlimited ammunition for every weapon. Other bonuses are: 
+There is unlimited ammunition for every weapon and when you hit a balloon, the bonus gun dissapear and is replaced the normal harpoon . Other bonuses are: 
 
 * A force field.
 
@@ -71,7 +71,7 @@ The player must try to shoot every ball with his arpoon until there is none left
    If you continuously shoot the same size balloons you will receive bonus points. Bonus points are also awarded for 
    remaining time at the end of a level. 
 
-     <a href="https://imgbb.com/"><img src="https://i.ibb.co/HYRb07G/Arcade-Pang-Buster-Bros-Pomping-World-Balloons.png" alt="Arcade-Pang-Buster-Bros-Pomping-World-Balloons" border="0"></a>
+   <a href="https://imgbb.com/"><img src="https://i.ibb.co/HYRb07G/Arcade-Pang-Buster-Bros-Pomping-World-Balloons.png" alt="Arcade-Pang-Buster-Bros-Pomping-World-Balloons" border="0"></a>
 
 * Levels: by passing levels, its difficulty will increase. With that you can prove your skills. 
 * Shooting: you can only shoot upwards.
@@ -82,7 +82,7 @@ By passing the levels, some creatures will appear.
 Points are not given by kiling them.
 * Sea Shell: 
    * If this creature touches you, it prevents you from shooting. But if you have the shield it doesn't take effect
-   * Only walks on the walls, floor, roof and blocks. Sometimes drops itself.
+   * Only walks on the walls, floor, roof and blocks. Sometimes drops itself from the ceiling to the ground.
 
 * Yellow Bird:
    * If the yellow bird hits you, also inflicts harm to itself.
