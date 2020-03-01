@@ -18,6 +18,8 @@ Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtra
 
 * [Title](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Title.wav)
 
+![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Title.png)
+
 * Stage 1: [Mt. Fuji](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2001a%20-%20Mt.%20Fuji.mp3) 
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/MTFUJI.PNG)
@@ -88,7 +90,11 @@ Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtra
 
 * [The End](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2011%20-%20The%20End.mp3)
 
+![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/The%20End.png)
+
 * [Level Completed](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001d%20-%20Level%20Complete.mp3)
+
+![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Level%20completed.png)
 
 * [Getting Late](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001b%20-%20Getting%20Late....mp3)
 
@@ -96,9 +102,15 @@ Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtra
 
 * [Continue](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001e%20-%20Continue.mp3)
 
+![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Continue.png)
+
 * [Game Over](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001f%20-%20Game%20Over.mp3)
 
+![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Game%20Over.png)
+
 * [High Score Table](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2012%20-%20High%20Score%20Table.mp3)
+
+![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/High%20Score.png)
 
 ## SFX
 --------------------------------------
