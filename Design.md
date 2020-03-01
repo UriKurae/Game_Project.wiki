@@ -93,6 +93,7 @@ Points are not given by kiling them.
 
 * Yellow Bird:
    * When it hits you also inflicts harm to itself.
+   * Life: 2 Hitpoints.
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/wLS0YsJ/yellow-bird-pang.png" alt="yellow-bird-pang" border="0"></a>
 
