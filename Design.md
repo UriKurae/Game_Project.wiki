@@ -65,8 +65,7 @@ If you continuously shoot the same size balloons you will receive bonus points. 
 
 ### Monsters
 By passing the levels, some creatures will appear.
-The crab will help you while the others try to kill you.
-
+Points are not given by kiling them.
 If Sea Shell touches you, it prevents you from shooting. Like the yellow bird.
 If the yellow bird hits you, also inflicts harm to itself
 
