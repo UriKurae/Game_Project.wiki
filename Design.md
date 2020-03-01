@@ -66,7 +66,10 @@ If you continuously shoot the same size balloons you will receive bonus points. 
 ### Monsters
 By passing the levels, some creatures will appear.
 Points are not given by kiling them.
-If Sea Shell touches you, it prevents you from shooting. Like the yellow bird.
+* Sea Shell: 
+   * If this creature touches you, it prevents you from shooting.
+   * Only walks on the walls, floor, roof and blocks. Sometimes drops itself.
+
 If the yellow bird hits you, also inflicts harm to itself
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/vwXrqc7/pang-mosnters.jpg" alt="pang-mosnters" border="0"></a>
