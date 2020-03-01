@@ -36,7 +36,7 @@
 
   - [Stage 14: New York](https://github.com/UriKurae/Game_Project/wiki/Art#stage-14-new-york)
 
-  - [Stage 15: Mayan](https://github.com/UriKurae/Game_Project/wiki/Art#stage-15-mayan-ruins)
+  - [Stage 15: Maya](https://github.com/UriKurae/Game_Project/wiki/Art#stage-15-mayan-ruins)
 
   - [Stage 16: Antartica](https://github.com/UriKurae/Game_Project/wiki/Art#stage-16-antarctica)
 
@@ -185,9 +185,9 @@ We are playing in New York in this stage. We find the city of New York as a back
 
 New York(Sunset)
 
-### Stage 15: Mayan
+### Stage 15: Maya
 
-In this stage, we are playing in the Mayan Ruins. We can see the famous Temple of Kukulcan and around it there are lot of grass and some rocks, same as in the real life. The stage has 3 levels: day, sunset and night time.
+In this stage, we are playing in the Maya. We can see the famous Temple of Kukulcan and around it there are lot of grass and some rocks, same as in the real life. The stage has 3 levels: day, sunset and night time.
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Maya.PNG)
 
