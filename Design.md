@@ -12,6 +12,8 @@
 
   - [Non-Playable Characters](https://github.com/UriKurae/Game_Project/wiki/Design#non-playable-characters)
 
+  - [Playable Characters](https://github.com/UriKurae/Game_Project/wiki/Design#non-playable-characters)
+
 - [Controls](https://github.com/UriKurae/Game_Project/wiki/Design#controls)
 
 ## Narrative Structure
