@@ -36,7 +36,7 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 * A force field.
 * An hourglass that slows the balls down.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/JHS829M/reloj-de-arena-pang.png" alt="reloj-de-arena-pang" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/fdfCyLb/reloj-de-arena-pang.png" alt="reloj-de-arena-pang" border="0"></a>
 
 * A clock which stops the balls for a short time.
 
