@@ -6,13 +6,13 @@
 
   - [Game Manual for Pang](https://github.com/UriKurae/Game_Project/wiki/Art#game-manual-for-pang)
 
-- [Sprites]()
+- [Sprites](https://github.com/UriKurae/Game_Project/wiki/Art#sprites)
 
-  - Playable Characters
+  - [Playable Characters](https://github.com/UriKurae/Game_Project/wiki/Art#playable-characters)
 
-  - Objects
+  - [Objects](https://github.com/UriKurae/Game_Project/wiki/Art#objects)
 
-  - Backgrounds
+  - [Backgrounds](https://github.com/UriKurae/Game_Project/wiki/Art#backgrounds)
 
 - [Level Art](https://github.com/UriKurae/Game_Project/wiki/Art#level-art)
 
@@ -81,23 +81,25 @@ Lucky of us, we managed to find the manual for the 1989's version, the only bad 
 
 ## Sprites
 
+This are all the sprites of the game Pang.
+
 ### Playable Characters
 
-Click here to see the playable characters.
+Click here to see the players sprites.
 
 ### Objects
 
-Click here to see the animals.
+Click here to see the animals sprites.
 
-Click here to see the fruits.
+Click here to see the fruits sprites.
 
-Click here to see Items & Weapons.
+Click here to see Items & Weapons sprites.
 
 ### Backgrounds
 
-Click here to see the backgrounds.
+Click here to see the backgrounds sprites.
 
-Click here to see the foregrounds.
+Click here to see the foregrounds sprites.
 
 ## Level art
 
