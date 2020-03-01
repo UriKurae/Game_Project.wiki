@@ -1,4 +1,19 @@
-### Design
+# Design
+
+## Page Content
+
+- Narrative Structure
+
+- Level Analysis
+
+  - Blocks
+
+  - Mechanics
+
+  - Monsters
+
+- Controls
+
 ## Narrative Structure
 The Buster Brothers must go on a trip to fight against bouncing balloons that are terrorizing the world.
 
