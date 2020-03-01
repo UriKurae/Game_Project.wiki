@@ -17,44 +17,55 @@
 All the soundtracks are in .mp3 format audio.
 Check here the music folder
 
-* Intro 
+* [Title](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Title.wav)
 
-* Title
+* Stage 1 [Mt. Fuji](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2001a%20-%20Mt.%20Fuji.mp3) 
 
-* Stage 1 
+* Stage 2 [Mt. Keirin](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2002%20-%20Mt.%20Keirin.mp3)
 
-* Stage 2
+* Stage 3 [Emerald Temple](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2003%20-%20Emerald%20Temple.mp3)
 
-* Stage 3
+* Stage 4 [Angkor Wat](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2004%20-%20Angkor%20Wat.mp3)
 
-* Stage 4
+* Stage 5 [Autralia](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2005%20-%20Australia.mp3)
 
-* Stage 5
+* Stage 6 [Taj Mahal](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2006%20-%20Taj%20Mahal.mp3)
 
-* Stage 6
+* Stage 7 [Leningrad](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2007%20-%20Leningrad.mp3)
 
-* Stage 7
+* Stage 8 [Paris](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2008%20-%20Paris.mp3)
 
-* Stage 8
+* Stage 9 [London](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2009%20-%20London.mp3)
 
-* Stage 9
+* Stage 10 [Barcelona](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2010%20-%20Barcelona.mp3)
 
-* Stage 10
+* Stage 11 [Athens](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2011%20-%20Athens.mp3)
 
-* Stage 11
+* Stage 12 [Egypt](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2012%20-%20Egypt.mp3)
 
-* Stage 12
+* Stage 13 [Kenya](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2013%20-%20Kenya.mp3)
 
-* Stage 13
+* Stage 14 [New York](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2014%20-%20New%20York.mp3)
 
-* Stage 14
+* Stage 15 [Maya](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2015%20-%20Maya.mp3)
 
-* Stage 15
+* Stage 16 [Antartic](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2016%20-%20Antarctic.mp3)
 
-* Stage 16
+* Stage 17 [Easter Island](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2017%20-%20Easter%20Island.mp3)
 
-* Stage 17
+* [The End](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2011%20-%20The%20End.mp3)
 
+* [Level Completed](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001d%20-%20Level%20Complete.mp3)
+
+* [Getting Late](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001b%20-%20Getting%20Late....mp3)
+
+* [Out of Time](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001c%20-%20Out%20of%20Time!.mp3)
+
+* [Continue](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001e%20-%20Continue.mp3)
+
+* [Game Over](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001f%20-%20Game%20Over.mp3)
+
+* [High Score Table](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2012%20-%20High%20Score%20Table.mp3)
 
 ## SFX
 --------------------------------------
