@@ -94,10 +94,10 @@ After Pang, there were 3 more Pang games. Mitchell Corporation wants to make a c
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/superpang.jpg)
 
-Later, in 1995, it was realised Pang!3, that in terms of visual appearance, was very bad. 
+Later, in 1995, it was realised [Pang!3](https://www.insertcoinclasicos.com/2013/09/23/pang-3-1995/), that in terms of visual appearance, was very bad. 
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/pang-3-flyer.jpg)
 
-Finally, in 2000, it was realised the less famous game of the saga, Mighty!Pang.
+Finally, in 2000, it was realised the less famous game of the saga, [Mighty!Pang](https://wiki.arcadeotaku.com/w/Mighty!_Pang).
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/mightyPang.jfif)
