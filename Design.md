@@ -87,7 +87,7 @@ Points are not given by kiling them.
    * Life: 3 Hitpoints.
 
 
-Also fruits fall from the ceiling. If you take them they will give you some extra points.
+Also fruits like lemons, cantaloupe, grapes... fall from the ceiling. If you take them they will give you some extra points.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7YBKgfY/pang-fruit.png" alt="pang-fruit" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/F6ds3KN/banana2-pang.png" alt="banana2-pang" border="0"></a>
