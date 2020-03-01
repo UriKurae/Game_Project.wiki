@@ -56,6 +56,7 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 Blocks are solid objects. Some of them can be broken by shooting at them. Others only serve to walk on it like the floor. The walls and the roof delimit the playable area
 
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/ladder_05.gif)
+
 ## Gameplay
 The player must try to shoot every ball with his arpoon until there is none left. Sometimes the player will need to climb or go down stairs to not die. Also he must be aware of the creatures: birds, robots and crabs, not all of them will help him.
 
@@ -70,7 +71,7 @@ The player must try to shoot every ball with his arpoon until there is none left
    If you continuously shoot the same size balloons you will receive bonus points. Bonus points are also awarded for 
    remaining time at the end of a level. 
 
-   <a href="https://imgbb.com/"><img src="https://i.ibb.co/HYRb07G/Arcade-Pang-Buster-Bros-Pomping-World-Balloons.png" alt="Arcade-Pang-Buster-Bros-Pomping-World-Balloons" border="0"></a>
+     <a href="https://imgbb.com/"><img src="https://i.ibb.co/HYRb07G/Arcade-Pang-Buster-Bros-Pomping-World-Balloons.png" alt="Arcade-Pang-Buster-Bros-Pomping-World-Balloons" border="0"></a>
 
 * Levels: by passing levels, its difficulty will increase. With that you can prove your skills. 
 * Shooting: you can only shoot upwards.
