@@ -82,6 +82,7 @@ By passing the levels, some creatures will appear. They can't kill you, but they
 Points are not given by kiling them.
 
 * Owl:
+   
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/yS1zjrx/pang-owl.png" alt="pang-owl" border="0"></a>
 
 * Sea Shell: 
@@ -103,7 +104,7 @@ Points are not given by kiling them.
    * Does not inflict damage.
    * Life: 3 Hitpoints.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/6ZCzS9h/pang-crab.png" alt="pang-crab" border="0"></a>
+   <a href="https://imgbb.com/"><img src="https://i.ibb.co/6ZCzS9h/pang-crab.png" alt="pang-crab" border="0"></a>
 
 Also fruits like lemons, cantaloupe, grapes... fall from the ceiling. If you take them they will give you some extra points.
 
