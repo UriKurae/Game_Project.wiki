@@ -82,6 +82,7 @@ By passing the levels, some creatures will appear. They can't kill you, but they
 Points are not given by kiling them.
 
 * Owl:
+   * Life: 2 Hitpoints.
    
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/yS1zjrx/pang-owl.png" alt="pang-owl" border="0"></a>
 
@@ -90,7 +91,6 @@ Points are not given by kiling them.
    * Life: 1 Hitpoint.
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/rtJNK5t/Sea-shell-pang.png" alt="Sea-shell-pang" border="0"></a>
-
 
 * Yellow Bird:
    * When it hits you also inflicts harm to itself.
@@ -101,10 +101,11 @@ Points are not given by kiling them.
 * Colibri
    
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/pyzmC0C/pang-colibri.png" alt="pang-colibri" border="0"></a>
+   * Life: 2 Hitpoints.
 
 * Crab
    * Does not inflict damage.
-   * Life: 3 Hitpoints.
+   * Life: 2 Hitpoints.
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/6ZCzS9h/pang-crab.png" alt="pang-crab" border="0"></a>
 
@@ -123,8 +124,8 @@ The keyboard controls are:
 * P: Right.
 * Space bar: fire
 
-### Controller
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/pang.png)
+A photo of the controller from the arcade machine.
 
 
 
