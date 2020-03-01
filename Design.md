@@ -47,7 +47,7 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 
 * Dynamite that pops all of the balloons down to their smallest size simultaneously. 
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/qWBfsNV/pang-dinamite.png" alt="pang-dinamite" border="0"></a>
+   <a href="https://imgbb.com/"><img src="https://i.ibb.co/qWBfsNV/pang-dinamite.png" alt="pang-dinamite" border="0"></a>
 
 ### Blocks
 Blocks are solid objects. Some of them can be broken by shooting at them. Others only serve to walk on it like the floor. The walls and the roof delimit the playable area
