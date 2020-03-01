@@ -2,7 +2,7 @@
 
 ## Team Photo
 
-![](https://imgur.com/a/ije5r0T)
+![](https://i.imgur.com/r8vzGA1.jpg)
 
 
 ## Game Title
