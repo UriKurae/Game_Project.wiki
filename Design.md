@@ -111,7 +111,7 @@ Points are not given by kiling them.
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/6ZCzS9h/pang-crab.png" alt="pang-crab" border="0"></a>
 
-Also fruits like lemons, cantaloupes, grapes... fall from the ceiling. If you take them they will give you some extra points.
+Also fruits like lemons, strawberries, grapes... fall from the ceiling. If you take them they will give you some extra points.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7YBKgfY/pang-fruit.png" alt="pang-fruit" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/F6ds3KN/banana2-pang.png" alt="banana2-pang" border="0"></a>
