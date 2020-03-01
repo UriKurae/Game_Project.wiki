@@ -19,7 +19,7 @@ The Buster Brothers must go on a trip to fight against bouncing balloons that ar
 
 ## Level Analysis
 The game has 50 levels at 17 different real locations as Mount Fuji, Taj Mahal, Paris, Barcelona, New York and London, among others.
-The difficulty gets incremented by passing the levels and things such as platforms on the "sky" appear (few can be broken by shooting them), also animals that can kill you. There are no bosses and the bigger balls bounce more than the little ones.
+The difficulty gets incremented by passing the levels and things such as platforms on the "sky" appear (few can be broken by shooting them), also creatures will appear. There are no bosses. The bigger balls bounce more than the little ones.
 The power-ups can be taken when you shoot a balloon and it, randomly, can drop: 
 
 * Double Wire, a twin harpoon that allows two shots at once.
@@ -35,6 +35,9 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 
 * A force field.
 * An hourglass that slows the balls down.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/JHS829M/reloj-de-arena-pang.png" alt="reloj-de-arena-pang" border="0"></a>
+
 * A clock which stops the balls for a short time.
 * Dynamite that pops all of the balloons down to their smallest size simultaneously. 
 
