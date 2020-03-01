@@ -67,7 +67,7 @@ If you continuously shoot the same size balloons you will receive bonus points. 
 By passing the levels, some creatures will appear.
 Points are not given by kiling them.
 * Sea Shell: 
-   * If this creature touches you, it prevents you from shooting. But if you have the shield it doesn't affect you
+   * If this creature touches you, it prevents you from shooting. But if you have the shield it doesn't take effect
    * Only walks on the walls, floor, roof and blocks. Sometimes drops itself.
 
 * Yellow Bird:
