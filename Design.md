@@ -23,12 +23,15 @@ The difficulty gets incremented by passing the levels and things such as platfor
 The power-ups can be taken when you shoot a balloon and it, randomly, can drop: 
 
 * Double Wire, a twin harpoon that allows two shots at once.
+
 ![](https://gamingpicks.files.wordpress.com/2014/04/pang_02.jpg?w=300&h=240)
 
 * Power Wire, a grappling hook that stays attached to the ceiling or block for a short 	period of time. This time can be decreased by rapidly pressing the fire button.
+
 ![](https://gamingpicks.files.wordpress.com/2014/04/pang_03.jpg?w=300&h=240)
 
 * Vulcan Missile, a high-caliber gun that works much like a machine gun allowing rapid shots.
+
 ![](https://gamingpicks.files.wordpress.com/2014/04/pang_01.jpg?w=300&h=240)
 
 There is unlimited ammunition for every weapon. Other bonuses are: 
