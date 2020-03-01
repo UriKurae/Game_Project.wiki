@@ -34,7 +34,7 @@ The power-ups can be taken when you shoot a balloon and it, randomly, can drop:
 
 ![](https://gamingpicks.files.wordpress.com/2014/04/pang_01.jpg?w=300&h=240)
 
-There is unlimited ammunition for every weapon and when you hit a balloon, the bonus gun dissapear and is replaced the normal harpoon . Other bonuses are: 
+There is unlimited ammunition for every weapon. Other bonuses are: 
 
 * A force field.
 
