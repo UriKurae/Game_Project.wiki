@@ -26,7 +26,7 @@ Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtra
 
 * Stage 4 [Angkor Wat](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2004%20-%20Angkor%20Wat.mp3)
 
-* Stage 5 [Autralia](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2005%20-%20Australia.mp3)
+* Stage 5 [Australia](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2005%20-%20Australia.mp3)
 
 * Stage 6 [Taj Mahal](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2006%20-%20Taj%20Mahal.mp3)
 
