@@ -67,7 +67,7 @@ If you continuously shoot the same size balloons you will receive bonus points. 
 By passing the levels, some creatures will appear.
 The crab will help you while the others try to kill you.
 
-If Sea Shell touches you, it prevents you from shooting 
+If Sea Shell touches you, it prevents you from shooting. Like the yellow bird.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/vwXrqc7/pang-mosnters.jpg" alt="pang-mosnters" border="0"></a>
 
