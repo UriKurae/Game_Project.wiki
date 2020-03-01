@@ -1,18 +1,18 @@
-# Design
+# Page Content
 
-## Page Content
+- [Narrative Structure]()
 
-- Narrative Structure
+- [Level Analysis]()
 
-- Level Analysis
+  - [Blocks]()
 
-  - Blocks
+- [Gameplay]()
 
-  - Mechanics
+  - [Mechanics]()
 
-  - Monsters
+  - [Monsters]()
 
-- Controls
+- [Controls]()
 
 ## Narrative Structure
 The Buster Brothers must go on a trip to fight against bouncing balloons that are terrorizing the world.
@@ -63,7 +63,7 @@ If you continuously shoot the same size balloons you will receive bonus points. 
 * Shooting: you can only shoot upwards.
 * Boosters: boosts are dropped sometimes to make things easier for a little peroid of time. For example the "Double Wire" (see the photography at the beggining).
 
-## Monsters
+### Monsters
 By passing the levels, some creatures will appear.
 The crab will help you while the others try to kill you.
 
