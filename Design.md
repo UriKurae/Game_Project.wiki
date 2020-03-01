@@ -82,10 +82,10 @@ Points are not given by kiling them.
 * Yellow Bird:
    * If the yellow bird hits you, also inflicts harm to itself.
 
+* Crab
+   * Does not inflict damage.
+   * Life: 3 Hitpoints.
 
-
-
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/vwXrqc7/pang-mosnters.jpg" alt="pang-mosnters" border="0"></a>
 
 Also fruits fall from the ceiling. If you take them they will give you some extra points.
 
