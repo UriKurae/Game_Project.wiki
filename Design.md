@@ -10,7 +10,7 @@
 
   - [Mechanics](https://github.com/UriKurae/Game_Project/wiki/Design#mechanics)
 
-  - [Monsters](https://github.com/UriKurae/Game_Project/wiki/Design#monsters)
+  - [Non-Playable Characters](https://github.com/UriKurae/Game_Project/wiki/Design#monsters)
 
 - [Controls](https://github.com/UriKurae/Game_Project/wiki/Design#controls)
 
