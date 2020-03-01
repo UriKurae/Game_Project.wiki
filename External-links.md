@@ -2,6 +2,20 @@
 
 ## General Analysis
 
+- [http://arcadevintageshop.blogspot.com/2014/03/la-saga-pang.html](http://arcadevintageshop.blogspot.com/2014/03/la-saga-pang.html)
+
+- [https://as.com/meristation/2009/09/05/reportajes/1252130400_037507.html](https://as.com/meristation/2009/09/05/reportajes/1252130400_037507.html)
+
+- [http://www.arcaderestoration.com/memorymap/8687/Super+Buster+Bros.aspx](http://www.arcaderestoration.com/memorymap/8687/Super+Buster+Bros.aspx)
+
+- [https://www.system16.com/hardware.php?id=792](https://www.system16.com/hardware.php?id=792)
+
+- [http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=pang](http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=pang)
+
+- [https://en.wikipedia.org/wiki/Zilog_Z80](https://en.wikipedia.org/wiki/Zilog_Z80)
+
+- [https://en.wikipedia.org/wiki/Raster_graphics](https://en.wikipedia.org/wiki/Raster_graphics)
+
 ## Design
 
 ## UI
@@ -9,3 +23,5 @@
 ## Audio
 
 ## Art
+
+- [https://www.youtube.com/watch?v=uJwdhhESPS8](https://www.youtube.com/watch?v=uJwdhhESPS8)
