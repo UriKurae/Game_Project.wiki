@@ -89,7 +89,8 @@ Points are not given by kiling them.
 
 Also fruits fall from the ceiling. If you take them they will give you some extra points.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/7YBKgfY/pang-fruit.png" alt="pang-fruit" border="0"></a>  <a href="https://imgbb.com/"><img src="https://i.ibb.co/2Mr8tsd/pang-banana.png" alt="pang-banana" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/7YBKgfY/pang-fruit.png" alt="pang-fruit" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/2Mr8tsd/pang-banana.png" alt="pang-banana" border="0"></a>
 
 ## Controls
 This game is a one or two player game controlled by joystick or keyboard. Only player 1 can use keyboard (cursor left/right and space). Player 2 must use the joystick in port 1. Player 2 can join the game by pressing the fire button.
