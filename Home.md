@@ -1,7 +1,7 @@
-# Middle Ambient studios project 1: Pang
+# Middle Ambient Studios Project 1: Pang
 
 
-## Game title
+## Game Title
 
 ![](https://i.imgur.com/yibELGG.png)
 
