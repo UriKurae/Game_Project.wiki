@@ -87,6 +87,7 @@ Points are not given by kiling them.
 
 * Sea Shell: 
    * Only walks on the walls, floor, roof and blocks. Sometimes drops itself from the ceiling to the ground.
+   * Life: 1 Hitpoint.
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/rtJNK5t/Sea-shell-pang.png" alt="Sea-shell-pang" border="0"></a>
 
