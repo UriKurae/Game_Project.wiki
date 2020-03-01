@@ -103,6 +103,7 @@ Points are not given by kiling them.
    * Does not inflict damage.
    * Life: 3 Hitpoints.
 
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/6ZCzS9h/pang-crab.png" alt="pang-crab" border="0"></a>
 
 Also fruits like lemons, cantaloupe, grapes... fall from the ceiling. If you take them they will give you some extra points.
 
