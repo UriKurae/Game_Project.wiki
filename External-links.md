@@ -34,6 +34,7 @@
 ## UI
 
  - [https://www.youtube.com/watch?v=70CHctsnuyw](https://www.youtube.com/watch?v=70CHctsnuyw)
+ - [https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/](https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/)
 
 ## Audio
 
