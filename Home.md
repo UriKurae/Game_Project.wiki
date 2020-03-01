@@ -1,5 +1,9 @@
 # Middle Ambient Studios Project 1: Pang
 
+## Team Logo
+
+![](https://i.imgur.com/tzYGt0v.png)
+
 ## Team Photo
 
 ![](https://i.imgur.com/AhjD9b0.jpg)
