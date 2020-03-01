@@ -100,6 +100,8 @@ Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtra
 
 * [Out of Time](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001c%20-%20Out%20of%20Time!.mp3)
 
+![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Out%20of%20Time.png)
+
 * [Continue](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001e%20-%20Continue.mp3)
 
 ![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Continue.png)
