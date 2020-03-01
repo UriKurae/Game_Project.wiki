@@ -32,3 +32,16 @@ Oriol Bernal
 * [Oriol's Github ](https://github.com/UriKurae)
 
 ## Section Index
+
+- [General Analysis](https://github.com/UriKurae/Game_Project/wiki/General-Analysis)
+
+- [Design](https://github.com/UriKurae/Game_Project/wiki/Design)
+
+- [UI](https://github.com/UriKurae/Game_Project/wiki/UI)
+
+- [Audio](https://github.com/UriKurae/Game_Project/wiki/Audio)
+
+- [Art](https://github.com/UriKurae/Game_Project/wiki/Art)
+
+- [External Links](https://github.com/UriKurae/Game_Project/wiki/External-links)
+
