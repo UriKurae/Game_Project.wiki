@@ -88,10 +88,12 @@ Points are not given by kiling them.
 
 
 * Yellow Bird:
-   * If the yellow bird hits you, also inflicts harm to itself.
+   * If you get hit by it you can't shot, also inflicts harm to itself.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/wLS0YsJ/yellow-bird-pang.png" alt="yellow-bird-pang" border="0"></a>
 
 * Colibri
-
+   * As the other creatures, if it hits you, you can not shoot. 
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/pyzmC0C/pang-colibri.png" alt="pang-colibri" border="0"></a>
 
