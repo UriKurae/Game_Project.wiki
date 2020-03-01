@@ -21,15 +21,15 @@
 - [https://vgmrips.net/wiki/Oki_MSM6295](https://vgmrips.net/wiki/Oki_MSM6295)
 
 ## Design
-- [https://en.wikipedia.org/wiki/Pang_(video_game)] (https://en.wikipedia.org/wiki/Pang_(video_game)
+- https://en.wikipedia.org/wiki/Pang_(video_game
 
-- [https://www.youtube.com/watch?v=UyhP6uLk9Fg]
+- https://www.youtube.com/watch?v=UyhP6uLk9Fg
 
-- [http://www.worldofspectrum.org/pub/sinclair/games-info/p/Pang(ErbeSoftwareS.A.).pdf]
+- http://www.worldofspectrum.org/pub/sinclair/games-info/p/Pang(ErbeSoftwareS.A.).pdf
 
-- [http://www.worldofspectrum.org/pub/sinclair/games-info/p/Pang.txt]
+- http://www.worldofspectrum.org/pub/sinclair/games-info/p/Pang.txt
 
-- [https://www.minijuegos.com/juego/pang]
+- https://www.minijuegos.com/juego/pang
 
 ## UI
 
