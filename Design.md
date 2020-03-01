@@ -78,7 +78,7 @@ Points are not given by kiling them.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/vwXrqc7/pang-mosnters.jpg" alt="pang-mosnters" border="0"></a>
 
-Also fruits fall from the ceiling. If u take them they will give you extra points.
+Also fruits fall from the ceiling. If you take them they will give you some extra points.
 
 ## Controls
 This game is a one or two player game controlled by joystick or keyboard. Only player 1 can use keyboard (cursor left/right and space). Player 2 must use the joystick in port 1. Player 2 can join the game by pressing the fire button.
