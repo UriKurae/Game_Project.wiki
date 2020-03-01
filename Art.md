@@ -14,6 +14,8 @@
 
   - [Backgrounds](https://github.com/UriKurae/Game_Project/wiki/Art#backgrounds)
 
+  - [UI](https://github.com/UriKurae/Game_Project/wiki/Art#ui)
+
 - [Level Art](https://github.com/UriKurae/Game_Project/wiki/Art#level-art)
 
   - [Stage 1: Mt. Fuji](https://github.com/UriKurae/Game_Project/wiki/Art#stage-1-mt-fuji)
