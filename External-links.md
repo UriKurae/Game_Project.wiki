@@ -41,3 +41,4 @@
 ## Art
 
 - [https://www.youtube.com/watch?v=uJwdhhESPS8](https://www.youtube.com/watch?v=uJwdhhESPS8)
+- [https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/](https://www.spriters-resource.com/arcade/pangbusterbrospompingworld/)
