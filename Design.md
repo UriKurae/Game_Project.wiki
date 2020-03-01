@@ -48,7 +48,7 @@ Blocks are solid objects. Some of them can be broken by shooting at them. Others
 The player must try to shoot every ball with his arpoon until there is none left. Sometimes the player will need to climb or go down stairs to not die. Also he must be aware of the creatures: birds, robots and crabs, not all of them will help him.
 
 ### Mechanics
-* Points: for each balloon you shot, you will get a determinated amount of points. Bigger the balloon, bigger the amount of points: 
+* Points: for each balloon you shot, you will get a determinated amount of points. Smaller the balloon, bigger the amount of points: 
    * Very big balloons: 100 points.
    * Big balloons: 200 points.
    * Small balloons: 300 points.
