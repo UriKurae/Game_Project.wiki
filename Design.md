@@ -1,18 +1,18 @@
 # Page Content
 
-- [Narrative Structure]()
+- [Narrative Structure](https://github.com/UriKurae/Game_Project/wiki/Design#page-content)
 
-- [Level Analysis]()
+- [Level Analysis](https://github.com/UriKurae/Game_Project/wiki/Design#level-analysis)
 
-  - [Blocks]()
+  - [Blocks](https://github.com/UriKurae/Game_Project/wiki/Design#blocks)
 
-- [Gameplay]()
+- [Gameplay](https://github.com/UriKurae/Game_Project/wiki/Design#gameplay)
 
-  - [Mechanics]()
+  - [Mechanics](https://github.com/UriKurae/Game_Project/wiki/Design#mechanics)
 
-  - [Monsters]()
+  - [Monsters](https://github.com/UriKurae/Game_Project/wiki/Design#monsters)
 
-- [Controls]()
+- [Controls](https://github.com/UriKurae/Game_Project/wiki/Design#controls)
 
 ## Narrative Structure
 The Buster Brothers must go on a trip to fight against bouncing balloons that are terrorizing the world.
