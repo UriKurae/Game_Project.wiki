@@ -82,7 +82,7 @@ By passing the levels, some creatures will appear. They can't kill you, but they
 Points are not given by kiling them.
 
 * Owl:
-   
+   <a href="https://imgbb.com/"><img src="https://i.ibb.co/yS1zjrx/pang-owl.png" alt="pang-owl" border="0"></a>
 
 * Sea Shell: 
    * Only walks on the walls, floor, roof and blocks. Sometimes drops itself from the ceiling to the ground.
