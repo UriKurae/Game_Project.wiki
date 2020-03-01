@@ -34,6 +34,9 @@ The power-ups can be taken when you shoot a balloon and it, randomly, can drop:
 There is unlimited ammunition for every weapon. Other bonuses are: 
 
 * A force field.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/0Yy6KRk/force-field-pang.png" alt="force-field-pang" border="0"></a>
+
 * An hourglass that slows the balls down.
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/fdfCyLb/reloj-de-arena-pang.png" alt="reloj-de-arena-pang" border="0"></a>
