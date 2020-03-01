@@ -93,7 +93,7 @@ Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Animal
 
 Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Balloons) to see the baloons sprites
 
-Click [here]() to see the food sprites.
+Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Food) to see the food sprites.
 
 Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Items%26Weapons) to see Items & Weapons sprites.
 
@@ -101,7 +101,7 @@ Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Items%
 
 Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Backgrounds) to see the backgrounds sprites.
 
-Click [here]() to see the foregrounds sprites.
+Click [here](https://github.com/UriKurae/Game_Project/tree/master/Sprites/Foregrounds) to see the foregrounds sprites.
 
 ### UI
 
