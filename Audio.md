@@ -1,16 +1,16 @@
 # Page Content
 
-- [Game Soundtrack]()
+- [Game Soundtrack](https://github.com/UriKurae/Game_Project/wiki/Audio#game-soundtrack)
 
-- [SFX]()
+- [SFX](https://github.com/UriKurae/Game_Project/wiki/Audio#sfx)
 
-  - [Sound Folder]()
+  - [Sound Folder](https://github.com/UriKurae/Game_Project/wiki/Audio#sound-folder)
 
-  - [Shoots]()
+  - [Shoots](https://github.com/UriKurae/Game_Project/wiki/Audio#shoots)
 
-  - [Special Sounds]()
+  - [Special Sounds](https://github.com/UriKurae/Game_Project/wiki/Audio#special-sounds)
 
-  - [Death and Enemies]()
+  - [Death and Enemies](https://github.com/UriKurae/Game_Project/wiki/Audio#death-and-enemies)
 
 ## Game Soundtrack
 -------------------
