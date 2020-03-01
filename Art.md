@@ -8,6 +8,12 @@
 
 - [Sprites]()
 
+  - Playable Characters
+
+  - Objects
+
+  - Backgrounds
+
 - [Level Art](https://github.com/UriKurae/Game_Project/wiki/Art#level-art)
 
   - [Stage 1: Mt. Fuji](https://github.com/UriKurae/Game_Project/wiki/Art#stage-1-mt-fuji)
@@ -72,6 +78,26 @@ Lucky of us, we managed to find the manual for the 1989's version, the only bad 
 ![](https://i.imgur.com/g74ptYB.png)
 
 ![](https://i.imgur.com/BdvFr05.png)
+
+## Sprites
+
+### Playable Characters
+
+Click here to see the playable characters.
+
+### Objects
+
+Click here to see the animals.
+
+Click here to see the fruits.
+
+Click here to see Items & Weapons.
+
+### Backgrounds
+
+Click here to see the backgrounds.
+
+Click here to see the foregrounds.
 
 ## Level art
 
