@@ -1,5 +1,9 @@
 # Middle Ambient Studios Project 1: Pang
 
+## Team Photo
+
+![](https://imgur.com/a/ije5r0T)
+
 
 ## Game Title
 
