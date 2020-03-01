@@ -114,6 +114,12 @@ Also fruits like lemons, cantaloupe, grapes... fall from the ceiling. If you tak
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/7YBKgfY/pang-fruit.png" alt="pang-fruit" border="0"></a>
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/F6ds3KN/banana2-pang.png" alt="banana2-pang" border="0"></a>
 
+### Playable Characters
+
+* Player 1 character:
+
+   <a href="https://imgbb.com/"><img src="https://i.ibb.co/m879pyQ/pl1-pang.png" alt="pl1-pang" border="0"></a>
+
 ## Controls
 This game is a one or two player game controlled by joystick or keyboard. Only player 1 can use keyboard (cursor left/right and space). Player 2 must use the joystick in port 1. Player 2 can join the game by pressing the fire button.
 The compatible joysticks are: Sinclair I, Sinclair II and Kempston
