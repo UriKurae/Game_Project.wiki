@@ -39,6 +39,8 @@
 ## Audio
 
 - https://www.youtube.com/watch?v=UyhP6uLk9Fg
+- https://www.youtube.com/watch?v=N8YJbBVUEos
+- https://www.youtube.com/watch?v=OeYIeaHjewU
 
 ## Art
 
