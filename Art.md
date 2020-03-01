@@ -2,9 +2,11 @@
 
 - [Mood Analysis](https://github.com/UriKurae/Game_Project/wiki/Art#mood-analysis)
 
-- [Concept Art](https://github.com/UriKurae/Game_Project/wiki/Art#concept-art)
+  - [Concept Art](https://github.com/UriKurae/Game_Project/wiki/Art#concept-art)
 
-- [Game Manual for Pang](https://github.com/UriKurae/Game_Project/wiki/Art#game-manual-for-pang)
+  - [Game Manual for Pang](https://github.com/UriKurae/Game_Project/wiki/Art#game-manual-for-pang)
+
+- [Sprites]()
 
 - [Level Art](https://github.com/UriKurae/Game_Project/wiki/Art#level-art)
 
