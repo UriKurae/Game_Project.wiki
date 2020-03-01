@@ -20,97 +20,97 @@ Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtra
 
 ![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Title.png)
 
-* Stage 1: [Mt. Fuji](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2001a%20-%20Mt.%20Fuji.mp3) 
+* Stage 1: [Mt. Fuji](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2001%20-%20Mt.%20Fuji.wav) 
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/MTFUJI.PNG)
 
-* Stage 2: [Mt. Keirin](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2002%20-%20Mt.%20Keirin.mp3)
+* Stage 2: [Mt. Keirin](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2002%20-%20Mt.%20Keirin.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/mtkeirin.PNG)
 
-* Stage 3: [Emerald Temple](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2003%20-%20Emerald%20Temple.mp3)
+* Stage 3: [Emerald Temple](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2003%20-%20Emerald%20Temple.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/EmeraldTemple.PNG)
 
-* Stage 4: [Ankor Wat](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2004%20-%20Angkor%20Wat.mp3)
+* Stage 4: [Ankor Wat](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2004%20-%20Angkor%20Wat.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Ankor%20Watt.PNG)
 
-* Stage 5: [Australia](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2005%20-%20Australia.mp3)
+* Stage 5: [Australia](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2005%20-%20Australia.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Australia.PNG)
 
-* Stage 6: [Taj Mahal](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2006%20-%20Taj%20Mahal.mp3)
+* Stage 6: [Taj Mahal](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2006%20-%20Taj%20Mahal.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Taj%20Mahal.PNG)
 
-* Stage 7: [Leningrad](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2007%20-%20Leningrad.mp3)
+* Stage 7: [Leningrad](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2007%20-%20Leningrad.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Leningrad.PNG)
 
-* Stage 8: [Paris](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2008%20-%20Paris.mp3)
+* Stage 8: [Paris](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2008%20-%20Paris.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Paris.PNG)
 
-* Stage 9: [London](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2009%20-%20London.mp3)
+* Stage 9: [London](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2009%20-%20London.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/London.PNG)
 
-* Stage 10: [Barcelona](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2010%20-%20Barcelona.mp3)
+* Stage 10: [Barcelona](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2010%20-%20Barcelona.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Barcelona.PNG)
 
-* Stage 11: [Athens](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2011%20-%20Athens.mp3)
+* Stage 11: [Athens](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2011%20-%20Athens.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Athenas.PNG)
 
-* Stage 12: [Egypt](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2012%20-%20Egypt.mp3)
+* Stage 12: [Egypt](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2012%20-%20Egypt.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Egypt.PNG)
 
-* Stage 13: [Kenya](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2013%20-%20Kenya.mp3)
+* Stage 13: [Kenya](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2013%20-%20Kenya.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Kenya.PNG)
 
-* Stage 14: [New York](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2014%20-%20New%20York.mp3)
+* Stage 14: [New York](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2014%20-%20New%20York.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/New%20York.PNG)
 
-* Stage 15: [Maya](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2015%20-%20Maya.mp3)
+* Stage 15: [Maya](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2015%20-%20Maya.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Maya.PNG)
 
-* Stage 16: [Antartica](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2016%20-%20Antarctic.mp3)
+* Stage 16: [Antartic](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2016%20-%20Antarctic.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/Antartica.PNG)
 
-* Stage 17: [Easter Island](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/PC%20Engine%20-%2017%20-%20Easter%20Island.mp3)
+* Stage 17: [Easter Island](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2017%20-%20Easter%20Island.wav)
 
 ![](https://github.com/LucasPG14/My-first-project/blob/master/EasterIsland.PNG)
 
-* [The End](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%2011%20-%20The%20End.mp3)
+* [The End](https://github.com/UriKurae/Game_Project/blob/master/Sound/Soundtracks/Arcade%20-%20The%20End.wav)
 
 ![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/The%20End.png)
 
-* [Level Completed](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001d%20-%20Level%20Complete.mp3)
+* [Level Completed](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001d%20-%20Level%20Complete.wav)
 
 ![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Level%20completed.png)
 
-* [Getting Late](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001b%20-%20Getting%20Late....mp3)
+* [Getting Late](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001b%20-%20Getting%20Late....wav)
 
-* [Out of Time](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001c%20-%20Out%20of%20Time!.mp3)
+* [Out of Time](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001c%20-%20Out%20of%20Time!.wav)
 
 ![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Out%20of%20Time.png)
 
-* [Continue](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001e%20-%20Continue.mp3)
+* [Continue](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001e%20-%20Continue.wav)
 
 ![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Continue.png)
 
-* [Game Over](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001f%20-%20Game%20Over.mp3)
+* [Game Over](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2001f%20-%20Game%20Over.wav)
 
 ![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/Game%20Over.png)
 
-* [High Score Table](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2012%20-%20High%20Score%20Table.mp3)
+* [High Score Table](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Arcade%20-%2012%20-%20High%20Score%20Table.wav)
 
 ![](https://github.com/Chuchocoronel/Test-Wiki/blob/master/High%20Score.png)
 
