@@ -40,6 +40,8 @@ Cannon Ball is an arcade video game created by [Hudson Soft](https://en.wikipedi
 
 ## Market positioning
 
+Pang it is cataloged inside the arcade videogames, and it is a videogame that was and is very popular. It's true that in the Pang saga, Super Pang it's more famous and more remembered than Pang, but Pang also was a very good game that make a great impact inside the industry of the videogames. 
+
 ## Technical profile
 
 This was the hardware that Pang used:
