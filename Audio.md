@@ -131,7 +131,7 @@ Here are all the sound effects of the game. If you want there's a folder with al
 
 ### Special Sounds
 ------------------------------------
-* [Achieve Points or take Ítems](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/AchievePoints.wav)
+* [Achieve Points or take Items](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/AchievePoints.wav)
 * [Hit by enemy](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/CantShoot.wav) (You can't Shoot)
 * [Barrier Lost](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/LoseBarrier.wav)
 * [Platform Destroy](https://github.com/UriKurae/Game_Project/blob/master/Sound/FX/PlatformDestroy.wav)
