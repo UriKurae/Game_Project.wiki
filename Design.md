@@ -124,6 +124,7 @@ The keyboard controls are:
 * P: Right.
 * Space bar: fire
 
+
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/pang.png)
 A photo of the controller from the arcade machine.
 
