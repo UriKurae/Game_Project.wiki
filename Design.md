@@ -39,6 +39,9 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/JHS829M/reloj-de-arena-pang.png" alt="reloj-de-arena-pang" border="0"></a>
 
 * A clock which stops the balls for a short time.
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/p3Fz0kq/pang-clock.png" alt="pang-clock" border="0"></a>
+
 * Dynamite that pops all of the balloons down to their smallest size simultaneously. 
 
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/dynamite.gif)
