@@ -14,7 +14,7 @@
 
 ## Game Soundtrack
 -------------------
-Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtracks) the music folder
+Check [here](https://github.com/UriKurae/Game_Project/tree/master/Sound/Soundtracks) the soundtrack folder
 
 * [Title](https://github.com/UriKurae/Game_Project/blob/master/Sound/Sounds%20Gameplay/Title.wav)
 
