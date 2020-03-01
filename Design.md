@@ -78,23 +78,25 @@ The player must try to shoot every ball with his arpoon until there is none left
 * Boosters: boosts are dropped sometimes to make things easier for a little peroid of time. For example the "Double Wire" (see the photography at the beggining).
 
 ### Non-Playable Characters
-By passing the levels, some creatures will appear.
+By passing the levels, some creatures will appear. They can't kill you, but they can prevent you from shooting instead you have the shield.
 Points are not given by kiling them.
+
+* Owl:
+   
+
 * Sea Shell: 
-   * If this creature touches you, it prevents you from shooting. But if you have the shield it doesn't take effect
    * Only walks on the walls, floor, roof and blocks. Sometimes drops itself from the ceiling to the ground.
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/rtJNK5t/Sea-shell-pang.png" alt="Sea-shell-pang" border="0"></a>
 
 
 * Yellow Bird:
-   * If you get hit by it you can't shot, also inflicts harm to itself.
+   * When it hits you also inflicts harm to itself.
 
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/wLS0YsJ/yellow-bird-pang.png" alt="yellow-bird-pang" border="0"></a>
 
 * Colibri
-   * As the other creatures, if it hits you, you can not shoot. 
-
+   
    <a href="https://imgbb.com/"><img src="https://i.ibb.co/pyzmC0C/pang-colibri.png" alt="pang-colibri" border="0"></a>
 
 * Crab
