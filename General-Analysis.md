@@ -48,7 +48,7 @@ This was the hardware that Pang used:
 
 - **Memory**: It has 8KB of memory RAM and 32KB of memory ROM
 
-- **Sound chip**: MSM6295 @8kHz and YM2413 @3.579545MHz
+- **Sound chip**: [MSM6295](https://vgmrips.net/wiki/Oki_MSM6295) @8kHz and [YM2413](https://en.wikipedia.org/wiki/Yamaha_YM2413) @3.579545MHz
 
 ![](https://github.com/vicboma1/PangGame/raw/master/assets/FWnEv-2.jpg)
 
