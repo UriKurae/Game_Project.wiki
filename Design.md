@@ -35,15 +35,15 @@ There is unlimited ammunition for every weapon. Other bonuses are:
 
 * A force field.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/0Yy6KRk/force-field-pang.png" alt="force-field-pang" border="0"></a>
+    <a href="https://imgbb.com/"><img src="https://i.ibb.co/0Yy6KRk/force-field-pang.png" alt="force-field-pang" border="0"></a>
 
 * An hourglass that slows the balls down.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/fdfCyLb/reloj-de-arena-pang.png" alt="reloj-de-arena-pang" border="0"></a>
+    <a href="https://imgbb.com/"><img src="https://i.ibb.co/fdfCyLb/reloj-de-arena-pang.png" alt="reloj-de-arena-pang" border="0"></a>
 
 * A clock which stops the balls for a short time.
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/p3Fz0kq/pang-clock.png" alt="pang-clock" border="0"></a>
+    <a href="https://imgbb.com/"><img src="https://i.ibb.co/p3Fz0kq/pang-clock.png" alt="pang-clock" border="0"></a>
 
 * Dynamite that pops all of the balloons down to their smallest size simultaneously. 
 
